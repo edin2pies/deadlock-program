@@ -3,10 +3,40 @@ from html import escape
 from django.conf import settings
 from django.test import TestCase
 from django.urls import reverse
-from . import catalog
+from . import catalog, counters
 
 
 class WorkspaceTests(TestCase):
+    def test_counter_sheet_matches_wiki_roster_and_standard_items(self):
+        self.assertEqual(set(counters.COUNTERS), {h["name"] for h in catalog.heroes()})
+        standard = {i["name"] for i in catalog.items() if i["mode"] == "Standard"}
+        for hero, items in counters.COUNTERS.items():
+            self.assertEqual(len(items), 5, hero)
+            self.assertEqual(len(set(items)), 5, hero)
+            self.assertTrue(set(items) <= standard, hero)
+
+    def test_counter_results_rank_shared_items_and_deduplicate_heroes(self):
+        results = counters.recommendations(["Apollo", "Calico", "Apollo"])
+        self.assertEqual(results[0][1]["count"], 2)
+        self.assertEqual(results[0][1]["heroes"], ["Apollo", "Calico"])
+        response = self.client.post(reverse("item_recommender"), {
+            "player_hero": "Abrams", "enemy_heroes": ["Apollo", "Calico"],
+        })
+        self.assertContains(response, "Shared counters")
+        self.assertContains(response, "Slowing Hex")
+        self.assertContains(response, "2 matches")
+        self.assertTemplateUsed(response, "recommender/item_recommender.html")
+        self.assertTemplateNotUsed(response, "recommender/results.html")
+
+    def test_every_hero_can_submit_the_planner(self):
+        for hero in catalog.heroes():
+            with self.subTest(hero=hero["name"]):
+                response = self.client.post(reverse("item_recommender"), {
+                    "player_hero": "Abrams", "enemy_heroes": [hero["name"]],
+                })
+                self.assertContains(response, "Counter items")
+                self.assertEqual(len(response.context["preferred_sorted"]), 5)
+
     def test_overview_and_tools_render(self):
         for route in ('home', 'item_recommender', 'hero_stats'):
             with self.subTest(route=route):

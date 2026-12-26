@@ -35,7 +35,7 @@ To refresh the snapshot from the public wiki API, install the optional import de
 .\.venv\Scripts\python.exe tools/import_deadlock_wiki.py
 ```
 
-The planner's curated recommendations are maintained separately from the wiki catalog. The interface is an independent fan project and is not affiliated with Valve.
+The planner's recommendations in `recommender/counters.py` are transcribed from the supplied [Deadlock Item Builder](https://deadlockitembuilder.com/) cheat sheet dated November 2026. Shared counters are ranked by the number of selected opponents they cover, then by their positions on the sheet. These suggestions are independent of the wiki snapshot and may change with patches. The interface is an independent fan project and is not affiliated with Valve.
 
 ## Checks
 

@@ -57,8 +57,14 @@ TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
         'DIRS': [],
-        'APP_DIRS': True,
+        'APP_DIRS': not DEBUG,
         'OPTIONS': {
+            # Read templates on each request during development, including files
+            # created after a previous lookup failed.
+            **({'loaders': [
+                'django.template.loaders.filesystem.Loader',
+                'django.template.loaders.app_directories.Loader',
+            ]} if DEBUG else {}),
             'context_processors': [
                 'django.template.context_processors.debug',
                 'django.template.context_processors.request',

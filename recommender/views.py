@@ -1,8 +1,7 @@
 from django.core.paginator import Paginator
 from django.shortcuts import render
 
-from . import catalog
-from .data import clean_hero_input, get_counter_items_ordered, prioritize_items, preferred_items
+from . import catalog, counters
 from .forms import HeroForm, HeroStatsForm
 
 
@@ -16,14 +15,20 @@ def item_recommender(request):
     form = HeroForm(request.POST if request.method == "POST" else None)
     if request.method == "POST" and form.is_valid():
         player = form.cleaned_data["player_hero"]
-        opponents = form.cleaned_data["enemy_heroes"]
-        known_items = {item["name"] for item in catalog.items() if item["mode"] == "Standard"}
-        counters = {name: details for name, details in get_counter_items_ordered(opponents)
-                    if name in known_items}
-        priority, other = prioritize_items(preferred_items.get(clean_hero_input(player), []), counters)
-        return render(request, "recommender/results.html", {
+        opponents = list(dict.fromkeys(form.cleaned_data["enemy_heroes"]))
+        items = {item["name"]: item for item in catalog.items() if item["mode"] == "Standard"}
+        priority, other = [], []
+        for name, details in counters.recommendations(opponents):
+            if name not in items:
+                continue
+            details["icon"] = items[name]["icon"]
+            target = priority if len(opponents) == 1 or details["count"] > 1 else other
+            target.append((name, details))
+        return render(request, "recommender/item_recommender.html", {
+            "show_results": True,
             "player_hero": player, "opponents": opponents,
             "preferred_sorted": priority, "remaining_sorted": other,
+            "counter_source": counters.SOURCE_URL,
         })
     return render(request, "recommender/item_recommender.html", {
         "form": form, "heroes": catalog.heroes(),

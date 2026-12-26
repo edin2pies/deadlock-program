@@ -1,21 +1,24 @@
 {% extends 'recommender/base.html' %}
+{% load static %}
 {% block title %}Planner results · Deadlock Field Guide{% endblock %}
 {% block breadcrumb %}Planner results{% endblock %}
 {% block content %}
-<div class="page-intro"><p class="eyebrow">Planner output</p><h1>Recommendations</h1><p>Results for {{ player_hero }} based on the selected opposing lineup.</p></div>
+<div class="page-intro"><p class="eyebrow">Planner output</p><h1>Recommendations</h1><p>Counter suggestions for your selected opposing lineup.</p></div>
 <section class="panel lineup-summary"><span class="eyebrow">Your hero</span><strong>{{ player_hero }}</strong><span class="eyebrow">Opposing lineup</span><div class="tag-list">{% for hero in opponents %}<span>{{ hero }}</span>{% endfor %}</div></section>
 {% if preferred_sorted %}
-<section class="result-section"><div class="section-heading"><div><p class="eyebrow">Priority</p><h2>Preferred items</h2></div><span class="section-rule"></span></div>
+<section class="result-section"><div class="section-heading"><div><p class="eyebrow">Priority</p><h2>{% if opponents|length > 1 %}Shared counters{% else %}Counter items{% endif %}</h2></div><span class="section-rule"></span></div>
 <div class="result-grid">{% for item, details in preferred_sorted %}
-  <article class="result-card"><span class="result-count">{{ details.count }} match{{ details.count|pluralize }}</span><h3>{{ item }}</h3><p>Related heroes</p><div class="tag-list">{% for hero in details.heroes %}<span>{{ hero }}</span>{% endfor %}</div></article>
+  <article class="result-card"><div class="result-item"><img src="{% static details.icon %}" alt="" width="48" height="48"><h3>{{ item }}</h3></div><span class="result-count">{{ details.count }} match{{ details.count|pluralize:"es" }}</span><p>Related heroes</p><div class="tag-list">{% for hero in details.heroes %}<span>{{ hero }}</span>{% endfor %}</div></article>
 {% endfor %}</div></section>
 {% endif %}
 {% if remaining_sorted %}
-<section class="result-section"><div class="section-heading"><div><p class="eyebrow">Additional options</p><h2>Other items</h2></div><span class="section-rule"></span></div>
+<section class="result-section"><div class="section-heading"><div><p class="eyebrow">Additional options</p><h2>Other counters</h2></div><span class="section-rule"></span></div>
 <div class="result-grid">{% for item, details in remaining_sorted %}
-  <article class="result-card"><span class="result-count">{{ details.count }} match{{ details.count|pluralize }}</span><h3>{{ item }}</h3><p>Related heroes</p><div class="tag-list">{% for hero in details.heroes %}<span>{{ hero }}</span>{% endfor %}</div></article>
+  <article class="result-card"><div class="result-item"><img src="{% static details.icon %}" alt="" width="48" height="48"><h3>{{ item }}</h3></div><span class="result-count">{{ details.count }} match{{ details.count|pluralize:"es" }}</span><p>Related heroes</p><div class="tag-list">{% for hero in details.heroes %}<span>{{ hero }}</span>{% endfor %}</div></article>
 {% endfor %}</div></section>
 {% endif %}
 {% if not preferred_sorted and not remaining_sorted %}<div class="panel"><p>No matching entries are available in the current reference.</p></div>{% endif %}
+<p class="reference-note">Suggestions from the supplied <a href="{{ counter_source }}">Deadlock Item Builder</a> cheat sheet, updated November 2026. Consider your hero, economy, and match before buying.</p>
 <div class="form-actions"><a class="button primary" href="{% url 'item_recommender' %}">Back to planner {% include 'recommender/icon.html' with name='arrow' %}</a></div>
+
 {% endblock %}
