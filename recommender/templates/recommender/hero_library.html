@@ -1,0 +1,27 @@
+{% extends 'recommender/base.html' %}
+{% load static %}
+{% block title %}Hero library · Deadlock Field Guide{% endblock %}
+{% block breadcrumb %}Hero library{% endblock %}
+{% block content %}
+<div class="page-intro"><p class="eyebrow">Wiki reference</p><h1>Hero library</h1><p>Browse the playable roster, hero tags, abilities, and base reference values.</p></div>
+<form class="library-filter panel" method="get">
+  <div class="search-wrap">{% include 'recommender/icon.html' with name='search' %}<label class="sr-only" for="hero-query">Search heroes</label><input id="hero-query" name="q" type="search" placeholder="Search heroes or tags…" value="{{ query }}"></div>
+  <button class="button primary" type="submit">Search</button>
+  {% if query %}<a class="button secondary" href="{% url 'hero_library' %}">Clear</a>{% endif %}
+</form>
+<p class="library-count">{{ heroes|length }} of {{ total }} heroes</p>
+<div class="library-grid">
+{% for hero in heroes %}
+  <article class="library-card">
+    <div class="library-identity"><img src="{% static hero.icon %}" alt="" width="64" height="64" loading="lazy"><div><p class="eyebrow">Hero</p><h2>{{ hero.name }}</h2></div></div>
+    <div class="tag-list">{% for tag in hero.tags %}<span>{{ tag }}</span>{% endfor %}</div>
+    <details class="library-details"><summary>Reference details</summary>
+      <p>Base health {{ hero.stats.health }} · Move speed {{ hero.stats.move_speed }} m/s</p>
+      <p>Abilities</p><ul>{% for ability in hero.abilities %}<li>{{ ability }}</li>{% endfor %}</ul>
+      <div class="source-links"><a href="{% url 'hero_stats' %}?hero={{ hero.id }}&amp;level=1">View stats</a><a href="{{ hero.icon_source }}">Icon source</a></div>
+    </details>
+    <a class="source-link" href="{{ hero.wiki_url }}">View on Deadlock Wiki {% include 'recommender/icon.html' with name='arrow' %}</a>
+  </article>
+{% empty %}<p class="panel">No heroes match your search.</p>{% endfor %}
+</div>
+{% endblock %}

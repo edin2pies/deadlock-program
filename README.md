@@ -1,64 +1,47 @@
-# Django Game Item Recommender
+# Deadlock Field Guide
 
-This Django web application is designed to provide item recommendations for the game *Deadlock*. It helps players choose the best items to counter opposing heroes in this MOBA-style game with shooter elements.
+An independent Django companion for Deadlock. The workspace includes an item planner, hero stats, and searchable hero and item libraries.
 
-## Features
-- Item recommendations based on enemy team composition.
-- User-friendly interface for hero selection and viewing item suggestions.
-- Easy setup and deployment with static files managed.
+## Run locally on Windows
 
-## Prerequisites
+From this project folder, using Python 3.12 or another supported Python version:
 
-Ensure you have the following installed on your machine:
-- Python 3.x
-- Django 3.x+
-- Git
-- Virtualenv (optional but recommended)
-
-## Setup and Installation
-
-Follow these steps to set up the project locally:
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/edin2pies/deadlock-program.git
-cd game-item-recommender
+```powershell
+py -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe manage.py migrate
+.\.venv\Scripts\python.exe manage.py runserver
 ```
 
-### 2. Create a Virtual Environment (optional)
+Open http://127.0.0.1:8000/ in your browser. If the virtual environment already exists, skip the first command. Calling its Python directly avoids PowerShell activation restrictions.
 
-```bash
-python -m venv env
-source env/bin/activate  # On Windows use `env\Scripts\activate`
+## Workspace
+
+- Overview introduces the available tools.
+- Item planner lets you select a hero and opposing lineup, filter the hero list, and review the existing recommendations.
+- Hero stats uses the wiki snapshot's base health and health growth. Other displayed values are base stats.
+- Hero and item libraries include local icons, links to their [Deadlock Wiki](https://deadlock.wiki/) pages, and icon source links.
+
+## Wiki snapshot
+
+`recommender/wiki_catalog.json` records the playable roster, hero tags and abilities, selected base stats, and item categories, tiers, modes, and costs. Icons are cached under `static/recommender/wiki`. Standard, Street Brawl, and seasonal entries are labeled separately. The snapshot is not automatically synchronized with game patches.
+
+Data and icon source pages are linked in the catalog and interface. Game artwork belongs to its respective owners. Review the wiki's file notices before redistributing assets.
+
+To refresh the snapshot from the public wiki API, install the optional import dependency and run the importer. Review the resulting changes before committing.
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements-tools.txt
+.\.venv\Scripts\python.exe tools/import_deadlock_wiki.py
 ```
 
-### 3. Install Dependencies
+The planner's curated recommendations are maintained separately from the wiki catalog. The interface is an independent fan project and is not affiliated with Valve.
 
-```bash
-pip install -r requirements.txt
+## Checks
+
+```powershell
+.\.venv\Scripts\python.exe manage.py check
+.\.venv\Scripts\python.exe manage.py test
 ```
 
-### 4. Collect Static Files with
-
-```bash
-python manage.py collectstatic
-```
-
-### 5. Apply Migrations
-
-```bash
-python manage.py migrate
-```
-
-### 6. Run the Server
-
-```bash
-python manage.py runserver
-```
-
-Visit http://127.0.0.1:8000/ in your browser to see the app in action.
-
-## Contributing
-
-Feel free to fork the project, make improvements, and submit pull requests.
+Templates are in `recommender/templates/recommender`. Shared styles and interactions are in `static/recommender`. The local Django development server is intended for previewing the app. Configure production settings before deploying publicly.

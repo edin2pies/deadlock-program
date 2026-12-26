@@ -1,0 +1,3792 @@
+{
+  "source": "https://deadlock.wiki/",
+  "retrieved_utc": "2026-12-26",
+  "heroes": [
+    {
+      "name": "Abrams",
+      "id": "abrams",
+      "wiki_url": "https://deadlock.wiki/Abrams",
+      "tags": [
+        "Tank",
+        "Brawler",
+        "Bull-Headed"
+      ],
+      "abilities": [
+        "Siphon Life",
+        "Shoulder Charge",
+        "Infernal Resilience",
+        "Seismic Impact"
+      ],
+      "stats": {
+        "health": 760,
+        "health_growth": 51,
+        "health_regen": 1.5,
+        "move_speed": 6.4,
+        "sprint_speed": 1.6,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/abrams.png",
+      "icon_source": "https://deadlock.wiki/File:Abrams.png"
+    },
+    {
+      "name": "Apollo",
+      "id": "apollo",
+      "wiki_url": "https://deadlock.wiki/Apollo",
+      "tags": [
+        "Finesse",
+        "Mobility",
+        "A Cut Above"
+      ],
+      "abilities": [
+        "Disengaging Sigil",
+        "Riposte",
+        "Flawless Advance",
+        "Itani Lo Sahn"
+      ],
+      "stats": {
+        "health": 730,
+        "health_growth": 47,
+        "health_regen": 1,
+        "move_speed": 7.2,
+        "sprint_speed": 1.6,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/apollo.png",
+      "icon_source": "https://deadlock.wiki/File:Apollo.png"
+    },
+    {
+      "name": "Baba",
+      "id": "baba",
+      "wiki_url": "https://deadlock.wiki/Baba",
+      "tags": [
+        "Cackling",
+        "Beady",
+        "Hexing"
+      ],
+      "abilities": [
+        "Threadsap",
+        "Granny Long Legs",
+        "Baba's Brew",
+        "Feed The Birds"
+      ],
+      "stats": {
+        "health": 740,
+        "health_growth": 47,
+        "health_regen": 2.5,
+        "move_speed": 6.4,
+        "sprint_speed": 1.6,
+        "stamina": 2
+      },
+      "icon": "recommender/wiki/heroes/baba.png",
+      "icon_source": "https://deadlock.wiki/File:Baba.png"
+    },
+    {
+      "name": "Bebop",
+      "id": "bebop",
+      "wiki_url": "https://deadlock.wiki/Bebop",
+      "tags": [
+        "Hook",
+        "Bomb",
+        "Punch"
+      ],
+      "abilities": [
+        "Exploding Uppercut",
+        "Sticky Bomb",
+        "Grapple Arm",
+        "Hyper Beam"
+      ],
+      "stats": {
+        "health": 830,
+        "health_growth": 55,
+        "health_regen": 2.5,
+        "move_speed": 6.45,
+        "sprint_speed": 4,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/bebop.png",
+      "icon_source": "https://deadlock.wiki/File:Bebop.png"
+    },
+    {
+      "name": "Billy",
+      "id": "billy",
+      "wiki_url": "https://deadlock.wiki/Billy",
+      "tags": [
+        "Punk",
+        "Chaotic",
+        "G.O.A.T."
+      ],
+      "abilities": [
+        "Bashdown",
+        "Rising Ram",
+        "Blasted",
+        "Chain Gang"
+      ],
+      "stats": {
+        "health": 775,
+        "health_growth": 55,
+        "health_regen": 2,
+        "move_speed": 7,
+        "sprint_speed": 1.6,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/billy.png",
+      "icon_source": "https://deadlock.wiki/File:Billy.png"
+    },
+    {
+      "name": "Calico",
+      "id": "calico",
+      "wiki_url": "https://deadlock.wiki/Calico",
+      "tags": [
+        "Tricksy",
+        "Slippery",
+        "Burst Damage"
+      ],
+      "abilities": [
+        "Gloom Bombs",
+        "Leaping Slash",
+        "Ava",
+        "Return to Shadows"
+      ],
+      "stats": {
+        "health": 695,
+        "health_growth": 39,
+        "health_regen": 2,
+        "move_speed": 6.8,
+        "sprint_speed": 1.6,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/calico.png",
+      "icon_source": "https://deadlock.wiki/File:Calico.png"
+    },
+    {
+      "name": "Celeste",
+      "id": "celeste",
+      "wiki_url": "https://deadlock.wiki/Celeste",
+      "tags": [
+        "Performer",
+        "Disruptive",
+        "Dazzling"
+      ],
+      "abilities": [
+        "Light Eater",
+        "Dazzling Trick",
+        "Radiant Daggers",
+        "Shining Wonder"
+      ],
+      "stats": {
+        "health": 655,
+        "health_growth": 35,
+        "health_regen": 1,
+        "move_speed": 6.2,
+        "sprint_speed": 1.6,
+        "stamina": 4
+      },
+      "icon": "recommender/wiki/heroes/celeste.png",
+      "icon_source": "https://deadlock.wiki/File:Celeste.png"
+    },
+    {
+      "name": "Deadman Danny",
+      "id": "deadman-danny",
+      "wiki_url": "https://deadlock.wiki/Deadman_Danny",
+      "tags": [
+        "Reckless",
+        "High-flying",
+        "Explosive"
+      ],
+      "abilities": [
+        "Strix Salvo",
+        "Chimera Mk1",
+        "Jettison Fuel",
+        "Close The Deal"
+      ],
+      "stats": {
+        "health": 695,
+        "health_growth": 41,
+        "health_regen": 3.25,
+        "move_speed": 6.4,
+        "sprint_speed": 1.6,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/deadman-danny.png",
+      "icon_source": "https://deadlock.wiki/File:Deadman_Danny.png"
+    },
+    {
+      "name": "The Doorman",
+      "id": "the-doorman",
+      "wiki_url": "https://deadlock.wiki/The_Doorman",
+      "tags": [
+        "Disorienting",
+        "Map Control",
+        "Mind Games"
+      ],
+      "abilities": [
+        "Call Bell",
+        "Doorway",
+        "Luggage Cart",
+        "Hotel Guest"
+      ],
+      "stats": {
+        "health": 715,
+        "health_growth": 44,
+        "health_regen": 1,
+        "move_speed": 7.9,
+        "sprint_speed": 1.6,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/the-doorman.png",
+      "icon_source": "https://deadlock.wiki/File:The_Doorman.png"
+    },
+    {
+      "name": "Drifter",
+      "id": "drifter",
+      "wiki_url": "https://deadlock.wiki/Drifter",
+      "tags": [
+        "Stalker",
+        "Bloodthirsty",
+        "Cruel"
+      ],
+      "abilities": [
+        "Rend",
+        "Stalker's Mark",
+        "Bloodscent",
+        "Eternal Night"
+      ],
+      "stats": {
+        "health": 715,
+        "health_growth": 43,
+        "health_regen": 3.5,
+        "move_speed": 6.9,
+        "sprint_speed": 1.6,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/drifter.png",
+      "icon_source": "https://deadlock.wiki/File:Drifter.png"
+    },
+    {
+      "name": "Dynamo",
+      "id": "dynamo",
+      "wiki_url": "https://deadlock.wiki/Dynamo",
+      "tags": [
+        "Teamplay",
+        "Initiator",
+        "Clutch"
+      ],
+      "abilities": [
+        "Kinetic Pulse",
+        "Quantum Entanglement",
+        "Rejuvenating Aurora",
+        "Singularity"
+      ],
+      "stats": {
+        "health": 830,
+        "health_growth": 64,
+        "health_regen": 1.75,
+        "move_speed": 6.7,
+        "sprint_speed": 1.6,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/dynamo.png",
+      "icon_source": "https://deadlock.wiki/File:Dynamo.png"
+    },
+    {
+      "name": "Graves",
+      "id": "graves",
+      "wiki_url": "https://deadlock.wiki/Graves",
+      "tags": [
+        "Morbid",
+        "Area Denial",
+        "Necromancer"
+      ],
+      "abilities": [
+        "Jar of Dead",
+        "Grasping Hands",
+        "Essence Theft",
+        "Borrowed Decree"
+      ],
+      "stats": {
+        "health": 695,
+        "health_growth": 37,
+        "health_regen": 1,
+        "move_speed": 6.5,
+        "sprint_speed": 2.2,
+        "stamina": 2
+      },
+      "icon": "recommender/wiki/heroes/graves.png",
+      "icon_source": "https://deadlock.wiki/File:Graves.png"
+    },
+    {
+      "name": "Grey Talon",
+      "id": "grey-talon",
+      "wiki_url": "https://deadlock.wiki/Grey_Talon",
+      "tags": [
+        "Precision",
+        "Hunter",
+        "Area Denial"
+      ],
+      "abilities": [
+        "Charged Shot",
+        "Rain of Arrows",
+        "Spirit Snare",
+        "Guided Owl"
+      ],
+      "stats": {
+        "health": 740,
+        "health_growth": 40,
+        "health_regen": 1.5,
+        "move_speed": 6.3,
+        "sprint_speed": 1.6,
+        "stamina": 4
+      },
+      "icon": "recommender/wiki/heroes/grey-talon.png",
+      "icon_source": "https://deadlock.wiki/File:Grey_Talon.png"
+    },
+    {
+      "name": "Haze",
+      "id": "haze",
+      "wiki_url": "https://deadlock.wiki/Haze",
+      "tags": [
+        "Assassin",
+        "Stealthy",
+        "Lethal"
+      ],
+      "abilities": [
+        "Sleep Dagger",
+        "Smoke Bomb",
+        "Fixation",
+        "Bullet Dance"
+      ],
+      "stats": {
+        "health": 695,
+        "health_growth": 35,
+        "health_regen": 2,
+        "move_speed": 8.2,
+        "sprint_speed": 1.6,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/haze.png",
+      "icon_source": "https://deadlock.wiki/File:Haze.png"
+    },
+    {
+      "name": "Holliday",
+      "id": "holliday",
+      "wiki_url": "https://deadlock.wiki/Holliday",
+      "tags": [
+        "Crackshot",
+        "Explosive",
+        "Apprehender"
+      ],
+      "abilities": [
+        "Powder Keg",
+        "Bounce Pad",
+        "Crackshot",
+        "Spirit Lasso"
+      ],
+      "stats": {
+        "health": 740,
+        "health_growth": 45,
+        "health_regen": 2,
+        "move_speed": 8.2,
+        "sprint_speed": 1.6,
+        "stamina": 2
+      },
+      "icon": "recommender/wiki/heroes/holliday.png",
+      "icon_source": "https://deadlock.wiki/File:Holliday.png"
+    },
+    {
+      "name": "Infernus",
+      "id": "infernus",
+      "wiki_url": "https://deadlock.wiki/Infernus",
+      "tags": [
+        "Arsonist",
+        "Explosive",
+        "Burn Rubber"
+      ],
+      "abilities": [
+        "Napalm",
+        "Flame Dash",
+        "Afterburn",
+        "Concussive Combustion"
+      ],
+      "stats": {
+        "health": 785,
+        "health_growth": 41,
+        "health_regen": 2,
+        "move_speed": 6.7,
+        "sprint_speed": 1.6,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/infernus.png",
+      "icon_source": "https://deadlock.wiki/File:Infernus.png"
+    },
+    {
+      "name": "Ivy",
+      "id": "ivy",
+      "wiki_url": "https://deadlock.wiki/Ivy",
+      "tags": [
+        "Team-up",
+        "Disruptor",
+        "Rock Solid"
+      ],
+      "abilities": [
+        "Entangling Thorns",
+        "Kudzu Connection",
+        "Stone Form",
+        "Air Drop"
+      ],
+      "stats": {
+        "health": 715,
+        "health_growth": 44,
+        "health_regen": 2,
+        "move_speed": 7.2,
+        "sprint_speed": 1.6,
+        "stamina": 4
+      },
+      "icon": "recommender/wiki/heroes/ivy.png",
+      "icon_source": "https://deadlock.wiki/File:Ivy.png"
+    },
+    {
+      "name": "Kelvin",
+      "id": "kelvin",
+      "wiki_url": "https://deadlock.wiki/Kelvin",
+      "tags": [
+        "Protector",
+        "Explorer",
+        "Ice Cold"
+      ],
+      "abilities": [
+        "Frost Grenade",
+        "Ice Path",
+        "Arctic Beam",
+        "Frozen Shelter"
+      ],
+      "stats": {
+        "health": 830,
+        "health_growth": 63,
+        "health_regen": 1,
+        "move_speed": 6.5,
+        "sprint_speed": 1.1,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/kelvin.png",
+      "icon_source": "https://deadlock.wiki/File:Kelvin.png"
+    },
+    {
+      "name": "Lady Geist",
+      "id": "lady-geist",
+      "wiki_url": "https://deadlock.wiki/Lady_Geist",
+      "tags": [
+        "Lifesteal",
+        "Self Damage",
+        "Fatale"
+      ],
+      "abilities": [
+        "Essence Bomb",
+        "Life Drain",
+        "Malice",
+        "Soul Exchange"
+      ],
+      "stats": {
+        "health": 830,
+        "health_growth": 54,
+        "health_regen": 1,
+        "move_speed": 6.3,
+        "sprint_speed": 2.4,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/lady-geist.png",
+      "icon_source": "https://deadlock.wiki/File:Lady_Geist.png"
+    },
+    {
+      "name": "Lash",
+      "id": "lash",
+      "wiki_url": "https://deadlock.wiki/Lash",
+      "tags": [
+        "Initiator",
+        "High-Flying",
+        "Arrogant"
+      ],
+      "abilities": [
+        "Ground Strike",
+        "Grapple",
+        "Flog",
+        "Death Slam"
+      ],
+      "stats": {
+        "health": 740,
+        "health_growth": 52,
+        "health_regen": 2,
+        "move_speed": 7.2,
+        "sprint_speed": 2.1,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/lash.png",
+      "icon_source": "https://deadlock.wiki/File:Lash.png"
+    },
+    {
+      "name": "McGinnis",
+      "id": "mcginnis",
+      "wiki_url": "https://deadlock.wiki/McGinnis",
+      "tags": [
+        "Inventor",
+        "Support",
+        "Disruption"
+      ],
+      "abilities": [
+        "Mini Turret",
+        "Medicinal Specter",
+        "Spectral Wall",
+        "Heavy Barrage"
+      ],
+      "stats": {
+        "health": 740,
+        "health_growth": 54,
+        "health_regen": 2,
+        "move_speed": 6.7,
+        "sprint_speed": 1.6,
+        "stamina": 2
+      },
+      "icon": "recommender/wiki/heroes/mcginnis.png",
+      "icon_source": "https://deadlock.wiki/File:McGinnis.png"
+    },
+    {
+      "name": "Mina",
+      "id": "mina",
+      "wiki_url": "https://deadlock.wiki/Mina",
+      "tags": [
+        "Harasser",
+        "Nimble",
+        "Vexing"
+      ],
+      "abilities": [
+        "Rake",
+        "Sanguine Retreat",
+        "Love Bites",
+        "Nox Nostra"
+      ],
+      "stats": {
+        "health": 630,
+        "health_growth": 29,
+        "health_regen": 1.5,
+        "move_speed": 6.5,
+        "sprint_speed": 1.6,
+        "stamina": 2
+      },
+      "icon": "recommender/wiki/heroes/mina.png",
+      "icon_source": "https://deadlock.wiki/File:Mina.png"
+    },
+    {
+      "name": "Mirage",
+      "id": "mirage",
+      "wiki_url": "https://deadlock.wiki/Mirage",
+      "tags": [
+        "Bodyguard",
+        "Traveller",
+        "Focused"
+      ],
+      "abilities": [
+        "Fire Scarabs",
+        "Dust Devil",
+        "Djinn's Mark",
+        "Traveler"
+      ],
+      "stats": {
+        "health": 695,
+        "health_growth": 47,
+        "health_regen": 1.5,
+        "move_speed": 7,
+        "sprint_speed": 1.6,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/mirage.png",
+      "icon_source": "https://deadlock.wiki/File:Mirage.png"
+    },
+    {
+      "name": "Mo & Krill",
+      "id": "mo-krill",
+      "wiki_url": "https://deadlock.wiki/Mo_&_Krill",
+      "tags": [
+        "Tag-Team",
+        "Initiator",
+        "Burrower"
+      ],
+      "abilities": [
+        "Scorn",
+        "Burrow",
+        "Sand Blast",
+        "Combo"
+      ],
+      "stats": {
+        "health": 880,
+        "health_growth": 68,
+        "health_regen": 1,
+        "move_speed": 8,
+        "sprint_speed": 1.6,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/mo-krill.png",
+      "icon_source": "https://deadlock.wiki/File:Mo_&_Krill.png"
+    },
+    {
+      "name": "Nurse Harrow",
+      "id": "nurse-harrow",
+      "wiki_url": "https://deadlock.wiki/Nurse_Harrow",
+      "tags": [
+        "Strict",
+        "Terrifying",
+        "Savior"
+      ],
+      "abilities": [
+        "Leech Therapy",
+        "Wretched Vapors",
+        "Healing Needles",
+        "Lurking Terrors"
+      ],
+      "stats": {
+        "health": 695,
+        "health_growth": 34,
+        "health_regen": 0,
+        "move_speed": 6.8,
+        "sprint_speed": 2.5,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/nurse-harrow.png",
+      "icon_source": "https://deadlock.wiki/File:Nurse_Harrow.png"
+    },
+    {
+      "name": "Paige",
+      "id": "paige",
+      "wiki_url": "https://deadlock.wiki/Paige",
+      "tags": [
+        "Helpful",
+        "Protector",
+        "Booksmart"
+      ],
+      "abilities": [
+        "Bookwyrm",
+        "Plot Armor",
+        "Captivating Read",
+        "Rallying Charge"
+      ],
+      "stats": {
+        "health": 650,
+        "health_growth": 33,
+        "health_regen": 2,
+        "move_speed": 6.9,
+        "sprint_speed": 3.5,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/paige.png",
+      "icon_source": "https://deadlock.wiki/File:Paige.png"
+    },
+    {
+      "name": "Paradox",
+      "id": "paradox",
+      "wiki_url": "https://deadlock.wiki/Paradox",
+      "tags": [
+        "Calculated",
+        "Disruptor",
+        "Tactician"
+      ],
+      "abilities": [
+        "Pulse Grenade",
+        "Time Wall",
+        "Kinetic Carbine",
+        "Paradoxical Swap"
+      ],
+      "stats": {
+        "health": 695,
+        "health_growth": 48,
+        "health_regen": 1,
+        "move_speed": 6.7,
+        "sprint_speed": 1.6,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/paradox.png",
+      "icon_source": "https://deadlock.wiki/File:Paradox.png"
+    },
+    {
+      "name": "Pocket",
+      "id": "pocket",
+      "wiki_url": "https://deadlock.wiki/Pocket",
+      "tags": [
+        "Trickster",
+        "Burst Damage",
+        "Frogs"
+      ],
+      "abilities": [
+        "Barrage",
+        "Flying Cloak",
+        "Enchanter's Satchel",
+        "Affliction"
+      ],
+      "stats": {
+        "health": 740,
+        "health_growth": 38,
+        "health_regen": 1,
+        "move_speed": 7.2,
+        "sprint_speed": 1.6,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/pocket.png",
+      "icon_source": "https://deadlock.wiki/File:Pocket.png"
+    },
+    {
+      "name": "Rat King",
+      "id": "rat-king",
+      "wiki_url": "https://deadlock.wiki/Rat_King",
+      "tags": [
+        "Scrappy",
+        "Regal",
+        "Tenacious"
+      ],
+      "abilities": [
+        "Scrap Grenade",
+        "Rat Swarm",
+        "Royal Pestments",
+        "Rule, Ratannia!"
+      ],
+      "stats": {
+        "health": 760,
+        "health_growth": 52,
+        "health_regen": 2,
+        "move_speed": 6.8,
+        "sprint_speed": 1.6,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/rat-king.png",
+      "icon_source": "https://deadlock.wiki/File:Rat_King.png"
+    },
+    {
+      "name": "Rem",
+      "id": "rem",
+      "wiki_url": "https://deadlock.wiki/Rem",
+      "tags": [
+        "Helpful",
+        "Tiny",
+        "zZzzZ"
+      ],
+      "abilities": [
+        "Pillow Toss",
+        "Tag Along",
+        "Lil Helpers",
+        "Naptime"
+      ],
+      "stats": {
+        "health": 650,
+        "health_growth": 30,
+        "health_regen": 2,
+        "move_speed": 7.2,
+        "sprint_speed": 4,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/rem.png",
+      "icon_source": "https://deadlock.wiki/File:Rem.png"
+    },
+    {
+      "name": "Seven",
+      "id": "seven",
+      "wiki_url": "https://deadlock.wiki/Seven",
+      "tags": [
+        "High Voltage",
+        "Merciless",
+        "Area Denial"
+      ],
+      "abilities": [
+        "Lightning Ball",
+        "Static Charge",
+        "Power Surge",
+        "Storm Cloud"
+      ],
+      "stats": {
+        "health": 695,
+        "health_growth": 43,
+        "health_regen": 1,
+        "move_speed": 6.7,
+        "sprint_speed": 1.8,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/seven.png",
+      "icon_source": "https://deadlock.wiki/File:Seven.png"
+    },
+    {
+      "name": "Shiv",
+      "id": "shiv",
+      "wiki_url": "https://deadlock.wiki/Shiv",
+      "tags": [
+        "Rage",
+        "Bleed",
+        "Repeat"
+      ],
+      "abilities": [
+        "Serrated Knives",
+        "Slice and Dice",
+        "Bloodletting",
+        "Killing Blow"
+      ],
+      "stats": {
+        "health": 785,
+        "health_growth": 48,
+        "health_regen": 2,
+        "move_speed": 6.5,
+        "sprint_speed": 1.6,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/shiv.png",
+      "icon_source": "https://deadlock.wiki/File:Shiv.png"
+    },
+    {
+      "name": "Silver",
+      "id": "silver",
+      "wiki_url": "https://deadlock.wiki/Silver",
+      "tags": [
+        "Feral",
+        "Hot Mess",
+        "Transformation"
+      ],
+      "abilities": [
+        "Slam Fire",
+        "Boot Kick",
+        "Entangling Bola",
+        "Lycan Curse"
+      ],
+      "stats": {
+        "health": 785,
+        "health_growth": 33,
+        "health_regen": 3,
+        "move_speed": 6.7,
+        "sprint_speed": 2.5,
+        "stamina": 2
+      },
+      "icon": "recommender/wiki/heroes/silver.png",
+      "icon_source": "https://deadlock.wiki/File:Silver.png"
+    },
+    {
+      "name": "Sinclair",
+      "id": "sinclair",
+      "wiki_url": "https://deadlock.wiki/Sinclair",
+      "tags": [
+        "Trickster",
+        "Copycat",
+        "Versatile"
+      ],
+      "abilities": [
+        "Vexing Bolt",
+        "Spectral Assistant",
+        "Rabbit Hex",
+        "Audience Participation"
+      ],
+      "stats": {
+        "health": 695,
+        "health_growth": 40,
+        "health_regen": 1,
+        "move_speed": 7.2,
+        "sprint_speed": 1.6,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/sinclair.png",
+      "icon_source": "https://deadlock.wiki/File:Sinclair.png"
+    },
+    {
+      "name": "Solomon",
+      "id": "solomon",
+      "wiki_url": "https://deadlock.wiki/Solomon",
+      "tags": [
+        "Strategist",
+        "Focused",
+        "Checkmate"
+      ],
+      "abilities": [
+        "Setup Bishop",
+        "Kingside Knight",
+        "Rook Battery",
+        "Develop Queen"
+      ],
+      "stats": {
+        "health": 740,
+        "health_growth": 42,
+        "health_regen": 2,
+        "move_speed": 6.7,
+        "sprint_speed": 3.25,
+        "stamina": 2
+      },
+      "icon": "recommender/wiki/heroes/solomon.png",
+      "icon_source": "https://deadlock.wiki/File:Solomon.png"
+    },
+    {
+      "name": "Venator",
+      "id": "venator",
+      "wiki_url": "https://deadlock.wiki/Venator",
+      "tags": [
+        "Devout",
+        "Arms Expert",
+        "Tactical"
+      ],
+      "abilities": [
+        "Consecrating Grenade",
+        "Gutshot",
+        "Hex-Lined Snap Trap",
+        "Ira Domini"
+      ],
+      "stats": {
+        "health": 775,
+        "health_growth": 45,
+        "health_regen": 2,
+        "move_speed": 6.4,
+        "sprint_speed": 1,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/venator.png",
+      "icon_source": "https://deadlock.wiki/File:Venator.png"
+    },
+    {
+      "name": "Victor",
+      "id": "victor",
+      "wiki_url": "https://deadlock.wiki/Victor",
+      "tags": [
+        "You",
+        "Can't",
+        "Kill Me"
+      ],
+      "abilities": [
+        "Pain Battery",
+        "Jumpstart",
+        "Aura of Suffering",
+        "Shocking Reanimation"
+      ],
+      "stats": {
+        "health": 760,
+        "health_growth": 36,
+        "health_regen": 1.5,
+        "move_speed": 6.3,
+        "sprint_speed": 1.1,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/victor.png",
+      "icon_source": "https://deadlock.wiki/File:Victor.png"
+    },
+    {
+      "name": "Vindicta",
+      "id": "vindicta",
+      "wiki_url": "https://deadlock.wiki/Vindicta",
+      "tags": [
+        "Sniper",
+        "Soaring",
+        "One Shot Kill"
+      ],
+      "abilities": [
+        "Stake",
+        "Flight",
+        "Crow Familiar",
+        "Assassinate"
+      ],
+      "stats": {
+        "health": 715,
+        "health_growth": 30,
+        "health_regen": 2,
+        "move_speed": 7.9,
+        "sprint_speed": 1.6,
+        "stamina": 2
+      },
+      "icon": "recommender/wiki/heroes/vindicta.png",
+      "icon_source": "https://deadlock.wiki/File:Vindicta.png"
+    },
+    {
+      "name": "Violet",
+      "id": "violet",
+      "wiki_url": "https://deadlock.wiki/Violet",
+      "tags": [
+        "Ambitious",
+        "Nimble",
+        "Creative"
+      ],
+      "abilities": [
+        "Living Ink",
+        "Flow State",
+        "Still Life",
+        "Abstract Landscape"
+      ],
+      "stats": {
+        "health": 675,
+        "health_growth": 36,
+        "health_regen": 2,
+        "move_speed": 6.9,
+        "sprint_speed": 2.5,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/violet.png",
+      "icon_source": "https://deadlock.wiki/File:Violet.png"
+    },
+    {
+      "name": "Viscous",
+      "id": "viscous",
+      "wiki_url": "https://deadlock.wiki/Viscous",
+      "tags": [
+        "Evasive",
+        "Disruptor",
+        "Gooey"
+      ],
+      "abilities": [
+        "Splatter",
+        "The Cube",
+        "Puddle Punch",
+        "Goo Ball"
+      ],
+      "stats": {
+        "health": 740,
+        "health_growth": 47,
+        "health_regen": 2,
+        "move_speed": 7.2,
+        "sprint_speed": 1.6,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/viscous.png",
+      "icon_source": "https://deadlock.wiki/File:Viscous.png"
+    },
+    {
+      "name": "Vyper",
+      "id": "vyper",
+      "wiki_url": "https://deadlock.wiki/Vyper",
+      "tags": [
+        "Gunner",
+        "Slippery",
+        "Rat-a-Tat"
+      ],
+      "abilities": [
+        "Screwjab Dagger",
+        "Lethal Venom",
+        "Slither",
+        "Petrifying Bola"
+      ],
+      "stats": {
+        "health": 740,
+        "health_growth": 37,
+        "health_regen": 2,
+        "move_speed": 6.9,
+        "sprint_speed": 1.6,
+        "stamina": 4
+      },
+      "icon": "recommender/wiki/heroes/vyper.png",
+      "icon_source": "https://deadlock.wiki/File:Vyper.png"
+    },
+    {
+      "name": "Warden",
+      "id": "warden",
+      "wiki_url": "https://deadlock.wiki/Warden",
+      "tags": [
+        "Initiator",
+        "Fearless",
+        "One Man Army"
+      ],
+      "abilities": [
+        "Alchemical Flask",
+        "Willpower",
+        "Binding Word",
+        "Last Stand"
+      ],
+      "stats": {
+        "health": 765,
+        "health_growth": 67,
+        "health_regen": 2,
+        "move_speed": 6.3,
+        "sprint_speed": 1.6,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/warden.png",
+      "icon_source": "https://deadlock.wiki/File:Warden.png"
+    },
+    {
+      "name": "Wraith",
+      "id": "wraith",
+      "wiki_url": "https://deadlock.wiki/Wraith",
+      "tags": [
+        "Duelist",
+        "Isolator",
+        "Telekinetic"
+      ],
+      "abilities": [
+        "Card Trick",
+        "Project Mind",
+        "Full Auto",
+        "Telekinesis"
+      ],
+      "stats": {
+        "health": 695,
+        "health_growth": 37,
+        "health_regen": 1,
+        "move_speed": 6.8,
+        "sprint_speed": 1.2,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/wraith.png",
+      "icon_source": "https://deadlock.wiki/File:Wraith.png"
+    },
+    {
+      "name": "Yamato",
+      "id": "yamato",
+      "wiki_url": "https://deadlock.wiki/Yamato",
+      "tags": [
+        "Relentless",
+        "Acrobatics",
+        "Pursuer"
+      ],
+      "abilities": [
+        "Power Slash",
+        "Flying Slash",
+        "Crimson Slash",
+        "Shadow Transformation"
+      ],
+      "stats": {
+        "health": 695,
+        "health_growth": 47,
+        "health_regen": 1,
+        "move_speed": 8.2,
+        "sprint_speed": 1.6,
+        "stamina": 3
+      },
+      "icon": "recommender/wiki/heroes/yamato.png",
+      "icon_source": "https://deadlock.wiki/File:Yamato.png"
+    }
+  ],
+  "items": [
+    {
+      "name": "Close Quarters",
+      "id": "close-quarters",
+      "category": "Weapon",
+      "tier": 1,
+      "mode": "Standard",
+      "cost": 800,
+      "wiki_url": "https://deadlock.wiki/Close_Quarters",
+      "icon": "recommender/wiki/items/close-quarters.png",
+      "icon_source": "https://deadlock.wiki/File:Close_Quarters.png"
+    },
+    {
+      "name": "Extended Magazine",
+      "id": "extended-magazine",
+      "category": "Weapon",
+      "tier": 1,
+      "mode": "Standard",
+      "cost": 800,
+      "wiki_url": "https://deadlock.wiki/Extended_Magazine",
+      "icon": "recommender/wiki/items/extended-magazine.png",
+      "icon_source": "https://deadlock.wiki/File:Extended_Magazine.png"
+    },
+    {
+      "name": "Headshot Booster",
+      "id": "headshot-booster",
+      "category": "Weapon",
+      "tier": 1,
+      "mode": "Standard",
+      "cost": 800,
+      "wiki_url": "https://deadlock.wiki/Headshot_Booster",
+      "icon": "recommender/wiki/items/headshot-booster.png",
+      "icon_source": "https://deadlock.wiki/File:Headshot_Booster.png"
+    },
+    {
+      "name": "High-Velocity Rounds",
+      "id": "high-velocity-rounds",
+      "category": "Weapon",
+      "tier": 1,
+      "mode": "Standard",
+      "cost": 800,
+      "wiki_url": "https://deadlock.wiki/High-Velocity_Rounds",
+      "icon": "recommender/wiki/items/high-velocity-rounds.png",
+      "icon_source": "https://deadlock.wiki/File:High-Velocity_Rounds.png"
+    },
+    {
+      "name": "Monster Rounds",
+      "id": "monster-rounds",
+      "category": "Weapon",
+      "tier": 1,
+      "mode": "Standard",
+      "cost": 800,
+      "wiki_url": "https://deadlock.wiki/Monster_Rounds",
+      "icon": "recommender/wiki/items/monster-rounds.png",
+      "icon_source": "https://deadlock.wiki/File:Monster_Rounds.png"
+    },
+    {
+      "name": "Rapid Rounds",
+      "id": "rapid-rounds",
+      "category": "Weapon",
+      "tier": 1,
+      "mode": "Standard",
+      "cost": 800,
+      "wiki_url": "https://deadlock.wiki/Rapid_Rounds",
+      "icon": "recommender/wiki/items/rapid-rounds.png",
+      "icon_source": "https://deadlock.wiki/File:Rapid_Rounds.png"
+    },
+    {
+      "name": "Restorative Shot",
+      "id": "restorative-shot",
+      "category": "Weapon",
+      "tier": 1,
+      "mode": "Standard",
+      "cost": 800,
+      "wiki_url": "https://deadlock.wiki/Restorative_Shot",
+      "icon": "recommender/wiki/items/restorative-shot.png",
+      "icon_source": "https://deadlock.wiki/File:Restorative_Shot.png"
+    },
+    {
+      "name": "Active Reload",
+      "id": "active-reload",
+      "category": "Weapon",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Active_Reload",
+      "icon": "recommender/wiki/items/active-reload.png",
+      "icon_source": "https://deadlock.wiki/File:Active_Reload.png"
+    },
+    {
+      "name": "Fleetfoot",
+      "id": "fleetfoot",
+      "category": "Weapon",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Fleetfoot",
+      "icon": "recommender/wiki/items/fleetfoot.png",
+      "icon_source": "https://deadlock.wiki/File:Fleetfoot.png"
+    },
+    {
+      "name": "Intensifying Magazine",
+      "id": "intensifying-magazine",
+      "category": "Weapon",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Intensifying_Magazine",
+      "icon": "recommender/wiki/items/intensifying-magazine.png",
+      "icon_source": "https://deadlock.wiki/File:Intensifying_Magazine.png"
+    },
+    {
+      "name": "Kinetic Dash",
+      "id": "kinetic-dash",
+      "category": "Weapon",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Kinetic_Dash",
+      "icon": "recommender/wiki/items/kinetic-dash.png",
+      "icon_source": "https://deadlock.wiki/File:Kinetic_Dash.png"
+    },
+    {
+      "name": "Long Range",
+      "id": "long-range",
+      "category": "Weapon",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Long_Range",
+      "icon": "recommender/wiki/items/long-range.png",
+      "icon_source": "https://deadlock.wiki/File:Long_Range.png"
+    },
+    {
+      "name": "Melee Charge",
+      "id": "melee-charge",
+      "category": "Weapon",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Melee_Charge",
+      "icon": "recommender/wiki/items/melee-charge.png",
+      "icon_source": "https://deadlock.wiki/File:Melee_Charge.png"
+    },
+    {
+      "name": "Mystic Shot",
+      "id": "mystic-shot",
+      "category": "Weapon",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Mystic_Shot",
+      "icon": "recommender/wiki/items/mystic-shot.png",
+      "icon_source": "https://deadlock.wiki/File:Mystic_Shot.png"
+    },
+    {
+      "name": "Opening Rounds",
+      "id": "opening-rounds",
+      "category": "Weapon",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Opening_Rounds",
+      "icon": "recommender/wiki/items/opening-rounds.png",
+      "icon_source": "https://deadlock.wiki/File:Opening_Rounds.png"
+    },
+    {
+      "name": "Recharging Rush",
+      "id": "recharging-rush",
+      "category": "Weapon",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Recharging_Rush",
+      "icon": "recommender/wiki/items/recharging-rush.png",
+      "icon_source": "https://deadlock.wiki/File:Recharging_Rush.png"
+    },
+    {
+      "name": "Slowing Bullets",
+      "id": "slowing-bullets",
+      "category": "Weapon",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Slowing_Bullets",
+      "icon": "recommender/wiki/items/slowing-bullets.png",
+      "icon_source": "https://deadlock.wiki/File:Slowing_Bullets.png"
+    },
+    {
+      "name": "Spirit Shredder",
+      "id": "spirit-shredder",
+      "category": "Weapon",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Spirit_Shredder",
+      "icon": "recommender/wiki/items/spirit-shredder.png",
+      "icon_source": "https://deadlock.wiki/File:Spirit_Shredder.png"
+    },
+    {
+      "name": "Split Shot",
+      "id": "split-shot",
+      "category": "Weapon",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Split_Shot",
+      "icon": "recommender/wiki/items/split-shot.png",
+      "icon_source": "https://deadlock.wiki/File:Split_Shot.png"
+    },
+    {
+      "name": "Stalker",
+      "id": "stalker",
+      "category": "Weapon",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Stalker",
+      "icon": "recommender/wiki/items/stalker.png",
+      "icon_source": "https://deadlock.wiki/File:Stalker.png"
+    },
+    {
+      "name": "Swift Striker",
+      "id": "swift-striker",
+      "category": "Weapon",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Swift_Striker",
+      "icon": "recommender/wiki/items/swift-striker.png",
+      "icon_source": "https://deadlock.wiki/File:Swift_Striker.png"
+    },
+    {
+      "name": "Titanic Magazine",
+      "id": "titanic-magazine",
+      "category": "Weapon",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Titanic_Magazine",
+      "icon": "recommender/wiki/items/titanic-magazine.png",
+      "icon_source": "https://deadlock.wiki/File:Titanic_Magazine.png"
+    },
+    {
+      "name": "Weakening Headshot",
+      "id": "weakening-headshot",
+      "category": "Weapon",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Weakening_Headshot",
+      "icon": "recommender/wiki/items/weakening-headshot.png",
+      "icon_source": "https://deadlock.wiki/File:Weakening_Headshot.png"
+    },
+    {
+      "name": "Alchemical Fire",
+      "id": "alchemical-fire",
+      "category": "Weapon",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Alchemical_Fire",
+      "icon": "recommender/wiki/items/alchemical-fire.png",
+      "icon_source": "https://deadlock.wiki/File:Alchemical_Fire.png"
+    },
+    {
+      "name": "Ballistic Enchantment",
+      "id": "ballistic-enchantment",
+      "category": "Weapon",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Ballistic_Enchantment",
+      "icon": "recommender/wiki/items/ballistic-enchantment.png",
+      "icon_source": "https://deadlock.wiki/File:Ballistic_Enchantment.png"
+    },
+    {
+      "name": "Berserker",
+      "id": "berserker",
+      "category": "Weapon",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Berserker",
+      "icon": "recommender/wiki/items/berserker.png",
+      "icon_source": "https://deadlock.wiki/File:Berserker.png"
+    },
+    {
+      "name": "Blood Tribute",
+      "id": "blood-tribute",
+      "category": "Weapon",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Blood_Tribute",
+      "icon": "recommender/wiki/items/blood-tribute.png",
+      "icon_source": "https://deadlock.wiki/File:Blood_Tribute.png"
+    },
+    {
+      "name": "Burst Fire",
+      "id": "burst-fire",
+      "category": "Weapon",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Burst_Fire",
+      "icon": "recommender/wiki/items/burst-fire.png",
+      "icon_source": "https://deadlock.wiki/File:Burst_Fire.png"
+    },
+    {
+      "name": "Cultist Sacrifice",
+      "id": "cultist-sacrifice",
+      "category": "Weapon",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Cultist_Sacrifice",
+      "icon": "recommender/wiki/items/cultist-sacrifice.png",
+      "icon_source": "https://deadlock.wiki/File:Cultist_Sacrifice.png"
+    },
+    {
+      "name": "Escalating Resilience",
+      "id": "escalating-resilience",
+      "category": "Weapon",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Escalating_Resilience",
+      "icon": "recommender/wiki/items/escalating-resilience.png",
+      "icon_source": "https://deadlock.wiki/File:Escalating_Resilience.png"
+    },
+    {
+      "name": "Express Shot",
+      "id": "express-shot",
+      "category": "Weapon",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Express_Shot",
+      "icon": "recommender/wiki/items/express-shot.png",
+      "icon_source": "https://deadlock.wiki/File:Express_Shot.png"
+    },
+    {
+      "name": "Headhunter",
+      "id": "headhunter",
+      "category": "Weapon",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Headhunter",
+      "icon": "recommender/wiki/items/headhunter.png",
+      "icon_source": "https://deadlock.wiki/File:Headhunter.png"
+    },
+    {
+      "name": "Heroic Aura",
+      "id": "heroic-aura",
+      "category": "Weapon",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Heroic_Aura",
+      "icon": "recommender/wiki/items/heroic-aura.png",
+      "icon_source": "https://deadlock.wiki/File:Heroic_Aura.png"
+    },
+    {
+      "name": "Hollow Point",
+      "id": "hollow-point",
+      "category": "Weapon",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Hollow_Point",
+      "icon": "recommender/wiki/items/hollow-point.png",
+      "icon_source": "https://deadlock.wiki/File:Hollow_Point.png"
+    },
+    {
+      "name": "Hunter's Aura",
+      "id": "hunter-s-aura",
+      "category": "Weapon",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Hunter's_Aura",
+      "icon": "recommender/wiki/items/hunter-s-aura.png",
+      "icon_source": "https://deadlock.wiki/File:Hunter's_Aura.png"
+    },
+    {
+      "name": "Point Blank",
+      "id": "point-blank",
+      "category": "Weapon",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Point_Blank",
+      "icon": "recommender/wiki/items/point-blank.png",
+      "icon_source": "https://deadlock.wiki/File:Point_Blank.png"
+    },
+    {
+      "name": "Shadow Weave",
+      "id": "shadow-weave",
+      "category": "Weapon",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Shadow_Weave",
+      "icon": "recommender/wiki/items/shadow-weave.png",
+      "icon_source": "https://deadlock.wiki/File:Shadow_Weave.png"
+    },
+    {
+      "name": "Sharpshooter",
+      "id": "sharpshooter",
+      "category": "Weapon",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Sharpshooter",
+      "icon": "recommender/wiki/items/sharpshooter.png",
+      "icon_source": "https://deadlock.wiki/File:Sharpshooter.png"
+    },
+    {
+      "name": "Spirit Rend",
+      "id": "spirit-rend",
+      "category": "Weapon",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Spirit_Rend",
+      "icon": "recommender/wiki/items/spirit-rend.png",
+      "icon_source": "https://deadlock.wiki/File:Spirit_Rend.png"
+    },
+    {
+      "name": "Tesla Bullets",
+      "id": "tesla-bullets",
+      "category": "Weapon",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Tesla_Bullets",
+      "icon": "recommender/wiki/items/tesla-bullets.png",
+      "icon_source": "https://deadlock.wiki/File:Tesla_Bullets.png"
+    },
+    {
+      "name": "Toxic Bullets",
+      "id": "toxic-bullets",
+      "category": "Weapon",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Toxic_Bullets",
+      "icon": "recommender/wiki/items/toxic-bullets.png",
+      "icon_source": "https://deadlock.wiki/File:Toxic_Bullets.png"
+    },
+    {
+      "name": "Weighted Shots",
+      "id": "weighted-shots",
+      "category": "Weapon",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Weighted_Shots",
+      "icon": "recommender/wiki/items/weighted-shots.png",
+      "icon_source": "https://deadlock.wiki/File:Weighted_Shots.png"
+    },
+    {
+      "name": "Armor Piercer",
+      "id": "armor-piercer",
+      "category": "Weapon",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Armor_Piercer",
+      "icon": "recommender/wiki/items/armor-piercer.png",
+      "icon_source": "https://deadlock.wiki/File:Armor_Piercer.png"
+    },
+    {
+      "name": "Capacitor",
+      "id": "capacitor",
+      "category": "Weapon",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Capacitor",
+      "icon": "recommender/wiki/items/capacitor.png",
+      "icon_source": "https://deadlock.wiki/File:Capacitor.png"
+    },
+    {
+      "name": "Crippling Headshot",
+      "id": "crippling-headshot",
+      "category": "Weapon",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Crippling_Headshot",
+      "icon": "recommender/wiki/items/crippling-headshot.png",
+      "icon_source": "https://deadlock.wiki/File:Crippling_Headshot.png"
+    },
+    {
+      "name": "Crushing Fists",
+      "id": "crushing-fists",
+      "category": "Weapon",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Crushing_Fists",
+      "icon": "recommender/wiki/items/crushing-fists.png",
+      "icon_source": "https://deadlock.wiki/File:Crushing_Fists.png"
+    },
+    {
+      "name": "Frenzy",
+      "id": "frenzy",
+      "category": "Weapon",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Frenzy",
+      "icon": "recommender/wiki/items/frenzy.png",
+      "icon_source": "https://deadlock.wiki/File:Frenzy.png"
+    },
+    {
+      "name": "Glass Cannon",
+      "id": "glass-cannon",
+      "category": "Weapon",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Glass_Cannon",
+      "icon": "recommender/wiki/items/glass-cannon.png",
+      "icon_source": "https://deadlock.wiki/File:Glass_Cannon.png"
+    },
+    {
+      "name": "Lucky Shot",
+      "id": "lucky-shot",
+      "category": "Weapon",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Lucky_Shot",
+      "icon": "recommender/wiki/items/lucky-shot.png",
+      "icon_source": "https://deadlock.wiki/File:Lucky_Shot.png"
+    },
+    {
+      "name": "Ricochet",
+      "id": "ricochet",
+      "category": "Weapon",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Ricochet",
+      "icon": "recommender/wiki/items/ricochet.png",
+      "icon_source": "https://deadlock.wiki/File:Ricochet.png"
+    },
+    {
+      "name": "Silencer",
+      "id": "silencer",
+      "category": "Weapon",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Silencer",
+      "icon": "recommender/wiki/items/silencer.png",
+      "icon_source": "https://deadlock.wiki/File:Silencer.png"
+    },
+    {
+      "name": "Spellslinger",
+      "id": "spellslinger",
+      "category": "Weapon",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Spellslinger",
+      "icon": "recommender/wiki/items/spellslinger.png",
+      "icon_source": "https://deadlock.wiki/File:Spellslinger.png"
+    },
+    {
+      "name": "Spiritual Overflow",
+      "id": "spiritual-overflow",
+      "category": "Weapon",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Spiritual_Overflow",
+      "icon": "recommender/wiki/items/spiritual-overflow.png",
+      "icon_source": "https://deadlock.wiki/File:Spiritual_Overflow.png"
+    },
+    {
+      "name": "Haunting Shot",
+      "id": "haunting-shot",
+      "category": "Weapon",
+      "tier": 5,
+      "mode": "Street Brawl",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Haunting_Shot",
+      "icon": "recommender/wiki/items/haunting-shot.png",
+      "icon_source": "https://deadlock.wiki/File:Haunting_Shot.png"
+    },
+    {
+      "name": "Infinite Rounds",
+      "id": "infinite-rounds",
+      "category": "Weapon",
+      "tier": 5,
+      "mode": "Street Brawl",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Infinite_Rounds",
+      "icon": "recommender/wiki/items/infinite-rounds.png",
+      "icon_source": "https://deadlock.wiki/File:Infinite_Rounds.png"
+    },
+    {
+      "name": "Runed Gauntlets",
+      "id": "runed-gauntlets",
+      "category": "Weapon",
+      "tier": 5,
+      "mode": "Street Brawl",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Runed_Gauntlets",
+      "icon": "recommender/wiki/items/runed-gauntlets.png",
+      "icon_source": "https://deadlock.wiki/File:Runed_Gauntlets.png"
+    },
+    {
+      "name": "Extra Charge",
+      "id": "extra-charge",
+      "category": "Spirit",
+      "tier": 1,
+      "mode": "Standard",
+      "cost": 800,
+      "wiki_url": "https://deadlock.wiki/Extra_Charge",
+      "icon": "recommender/wiki/items/extra-charge.png",
+      "icon_source": "https://deadlock.wiki/File:Extra_Charge.png"
+    },
+    {
+      "name": "Extra Spirit",
+      "id": "extra-spirit",
+      "category": "Spirit",
+      "tier": 1,
+      "mode": "Standard",
+      "cost": 800,
+      "wiki_url": "https://deadlock.wiki/Extra_Spirit",
+      "icon": "recommender/wiki/items/extra-spirit.png",
+      "icon_source": "https://deadlock.wiki/File:Extra_Spirit.png"
+    },
+    {
+      "name": "Golden Goose Egg",
+      "id": "golden-goose-egg",
+      "category": "Spirit",
+      "tier": 1,
+      "mode": "Standard",
+      "cost": 800,
+      "wiki_url": "https://deadlock.wiki/Golden_Goose_Egg",
+      "icon": "recommender/wiki/items/golden-goose-egg.png",
+      "icon_source": "https://deadlock.wiki/File:Golden_Goose_Egg.png"
+    },
+    {
+      "name": "Mystic Burst",
+      "id": "mystic-burst",
+      "category": "Spirit",
+      "tier": 1,
+      "mode": "Standard",
+      "cost": 800,
+      "wiki_url": "https://deadlock.wiki/Mystic_Burst",
+      "icon": "recommender/wiki/items/mystic-burst.png",
+      "icon_source": "https://deadlock.wiki/File:Mystic_Burst.png"
+    },
+    {
+      "name": "Mystic Expansion",
+      "id": "mystic-expansion",
+      "category": "Spirit",
+      "tier": 1,
+      "mode": "Standard",
+      "cost": 800,
+      "wiki_url": "https://deadlock.wiki/Mystic_Expansion",
+      "icon": "recommender/wiki/items/mystic-expansion.png",
+      "icon_source": "https://deadlock.wiki/File:Mystic_Expansion.png"
+    },
+    {
+      "name": "Mystic Regeneration",
+      "id": "mystic-regeneration",
+      "category": "Spirit",
+      "tier": 1,
+      "mode": "Standard",
+      "cost": 800,
+      "wiki_url": "https://deadlock.wiki/Mystic_Regeneration",
+      "icon": "recommender/wiki/items/mystic-regeneration.png",
+      "icon_source": "https://deadlock.wiki/File:Mystic_Regeneration.png"
+    },
+    {
+      "name": "Rusted Barrel",
+      "id": "rusted-barrel",
+      "category": "Spirit",
+      "tier": 1,
+      "mode": "Standard",
+      "cost": 800,
+      "wiki_url": "https://deadlock.wiki/Rusted_Barrel",
+      "icon": "recommender/wiki/items/rusted-barrel.png",
+      "icon_source": "https://deadlock.wiki/File:Rusted_Barrel.png"
+    },
+    {
+      "name": "Spirit Strike",
+      "id": "spirit-strike",
+      "category": "Spirit",
+      "tier": 1,
+      "mode": "Standard",
+      "cost": 800,
+      "wiki_url": "https://deadlock.wiki/Spirit_Strike",
+      "icon": "recommender/wiki/items/spirit-strike.png",
+      "icon_source": "https://deadlock.wiki/File:Spirit_Strike.png"
+    },
+    {
+      "name": "Arcane Surge",
+      "id": "arcane-surge",
+      "category": "Spirit",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Arcane_Surge",
+      "icon": "recommender/wiki/items/arcane-surge.png",
+      "icon_source": "https://deadlock.wiki/File:Arcane_Surge.png"
+    },
+    {
+      "name": "Bullet Resist Shredder",
+      "id": "bullet-resist-shredder",
+      "category": "Spirit",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Bullet_Resist_Shredder",
+      "icon": "recommender/wiki/items/bullet-resist-shredder.png",
+      "icon_source": "https://deadlock.wiki/File:Bullet_Resist_Shredder.png"
+    },
+    {
+      "name": "Cold Front",
+      "id": "cold-front",
+      "category": "Spirit",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Cold_Front",
+      "icon": "recommender/wiki/items/cold-front.png",
+      "icon_source": "https://deadlock.wiki/File:Cold_Front.png"
+    },
+    {
+      "name": "Compress Cooldown",
+      "id": "compress-cooldown",
+      "category": "Spirit",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Compress_Cooldown",
+      "icon": "recommender/wiki/items/compress-cooldown.png",
+      "icon_source": "https://deadlock.wiki/File:Compress_Cooldown.png"
+    },
+    {
+      "name": "Duration Extender",
+      "id": "duration-extender",
+      "category": "Spirit",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Duration_Extender",
+      "icon": "recommender/wiki/items/duration-extender.png",
+      "icon_source": "https://deadlock.wiki/File:Duration_Extender.png"
+    },
+    {
+      "name": "Improved Spirit",
+      "id": "improved-spirit",
+      "category": "Spirit",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Improved_Spirit",
+      "icon": "recommender/wiki/items/improved-spirit.png",
+      "icon_source": "https://deadlock.wiki/File:Improved_Spirit.png"
+    },
+    {
+      "name": "Mystic Slow",
+      "id": "mystic-slow",
+      "category": "Spirit",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Mystic_Slow",
+      "icon": "recommender/wiki/items/mystic-slow.png",
+      "icon_source": "https://deadlock.wiki/File:Mystic_Slow.png"
+    },
+    {
+      "name": "Mystic Vulnerability",
+      "id": "mystic-vulnerability",
+      "category": "Spirit",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Mystic_Vulnerability",
+      "icon": "recommender/wiki/items/mystic-vulnerability.png",
+      "icon_source": "https://deadlock.wiki/File:Mystic_Vulnerability.png"
+    },
+    {
+      "name": "Quicksilver Reload",
+      "id": "quicksilver-reload",
+      "category": "Spirit",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Quicksilver_Reload",
+      "icon": "recommender/wiki/items/quicksilver-reload.png",
+      "icon_source": "https://deadlock.wiki/File:Quicksilver_Reload.png"
+    },
+    {
+      "name": "Slowing Hex",
+      "id": "slowing-hex",
+      "category": "Spirit",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Slowing_Hex",
+      "icon": "recommender/wiki/items/slowing-hex.png",
+      "icon_source": "https://deadlock.wiki/File:Slowing_Hex.png"
+    },
+    {
+      "name": "Spirit Sap",
+      "id": "spirit-sap",
+      "category": "Spirit",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Spirit_Sap",
+      "icon": "recommender/wiki/items/spirit-sap.png",
+      "icon_source": "https://deadlock.wiki/File:Spirit_Sap.png"
+    },
+    {
+      "name": "Suppressor",
+      "id": "suppressor",
+      "category": "Spirit",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Suppressor",
+      "icon": "recommender/wiki/items/suppressor.png",
+      "icon_source": "https://deadlock.wiki/File:Suppressor.png"
+    },
+    {
+      "name": "Decay",
+      "id": "decay",
+      "category": "Spirit",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Decay",
+      "icon": "recommender/wiki/items/decay.png",
+      "icon_source": "https://deadlock.wiki/File:Decay.png"
+    },
+    {
+      "name": "Disarming Hex",
+      "id": "disarming-hex",
+      "category": "Spirit",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Disarming_Hex",
+      "icon": "recommender/wiki/items/disarming-hex.png",
+      "icon_source": "https://deadlock.wiki/File:Disarming_Hex.png"
+    },
+    {
+      "name": "Greater Expansion",
+      "id": "greater-expansion",
+      "category": "Spirit",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Greater_Expansion",
+      "icon": "recommender/wiki/items/greater-expansion.png",
+      "icon_source": "https://deadlock.wiki/File:Greater_Expansion.png"
+    },
+    {
+      "name": "Knockdown",
+      "id": "knockdown",
+      "category": "Spirit",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Knockdown",
+      "icon": "recommender/wiki/items/knockdown.png",
+      "icon_source": "https://deadlock.wiki/File:Knockdown.png"
+    },
+    {
+      "name": "Radiant Regeneration",
+      "id": "radiant-regeneration",
+      "category": "Spirit",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Radiant_Regeneration",
+      "icon": "recommender/wiki/items/radiant-regeneration.png",
+      "icon_source": "https://deadlock.wiki/File:Radiant_Regeneration.png"
+    },
+    {
+      "name": "Rapid Recharge",
+      "id": "rapid-recharge",
+      "category": "Spirit",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Rapid_Recharge",
+      "icon": "recommender/wiki/items/rapid-recharge.png",
+      "icon_source": "https://deadlock.wiki/File:Rapid_Recharge.png"
+    },
+    {
+      "name": "Silence Wave",
+      "id": "silence-wave",
+      "category": "Spirit",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Silence_Wave",
+      "icon": "recommender/wiki/items/silence-wave.png",
+      "icon_source": "https://deadlock.wiki/File:Silence_Wave.png"
+    },
+    {
+      "name": "Spirit Snatch",
+      "id": "spirit-snatch",
+      "category": "Spirit",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Spirit_Snatch",
+      "icon": "recommender/wiki/items/spirit-snatch.png",
+      "icon_source": "https://deadlock.wiki/File:Spirit_Snatch.png"
+    },
+    {
+      "name": "Superior Cooldown",
+      "id": "superior-cooldown",
+      "category": "Spirit",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Superior_Cooldown",
+      "icon": "recommender/wiki/items/superior-cooldown.png",
+      "icon_source": "https://deadlock.wiki/File:Superior_Cooldown.png"
+    },
+    {
+      "name": "Superior Duration",
+      "id": "superior-duration",
+      "category": "Spirit",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Superior_Duration",
+      "icon": "recommender/wiki/items/superior-duration.png",
+      "icon_source": "https://deadlock.wiki/File:Superior_Duration.png"
+    },
+    {
+      "name": "Surge of Power",
+      "id": "surge-of-power",
+      "category": "Spirit",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Surge_of_Power",
+      "icon": "recommender/wiki/items/surge-of-power.png",
+      "icon_source": "https://deadlock.wiki/File:Surge_of_Power.png"
+    },
+    {
+      "name": "Tankbuster",
+      "id": "tankbuster",
+      "category": "Spirit",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Tankbuster",
+      "icon": "recommender/wiki/items/tankbuster.png",
+      "icon_source": "https://deadlock.wiki/File:Tankbuster.png"
+    },
+    {
+      "name": "Torment Pulse",
+      "id": "torment-pulse",
+      "category": "Spirit",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Torment_Pulse",
+      "icon": "recommender/wiki/items/torment-pulse.png",
+      "icon_source": "https://deadlock.wiki/File:Torment_Pulse.png"
+    },
+    {
+      "name": "Arctic Blast",
+      "id": "arctic-blast",
+      "category": "Spirit",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Arctic_Blast",
+      "icon": "recommender/wiki/items/arctic-blast.png",
+      "icon_source": "https://deadlock.wiki/File:Arctic_Blast.png"
+    },
+    {
+      "name": "Boundless Spirit",
+      "id": "boundless-spirit",
+      "category": "Spirit",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Boundless_Spirit",
+      "icon": "recommender/wiki/items/boundless-spirit.png",
+      "icon_source": "https://deadlock.wiki/File:Boundless_Spirit.png"
+    },
+    {
+      "name": "Cursed Relic",
+      "id": "cursed-relic",
+      "category": "Spirit",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Cursed_Relic",
+      "icon": "recommender/wiki/items/cursed-relic.png",
+      "icon_source": "https://deadlock.wiki/File:Cursed_Relic.png"
+    },
+    {
+      "name": "Echo Shard",
+      "id": "echo-shard",
+      "category": "Spirit",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Echo_Shard",
+      "icon": "recommender/wiki/items/echo-shard.png",
+      "icon_source": "https://deadlock.wiki/File:Echo_Shard.png"
+    },
+    {
+      "name": "Escalating Exposure",
+      "id": "escalating-exposure",
+      "category": "Spirit",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Escalating_Exposure",
+      "icon": "recommender/wiki/items/escalating-exposure.png",
+      "icon_source": "https://deadlock.wiki/File:Escalating_Exposure.png"
+    },
+    {
+      "name": "Ethereal Shift",
+      "id": "ethereal-shift",
+      "category": "Spirit",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Ethereal_Shift",
+      "icon": "recommender/wiki/items/ethereal-shift.png",
+      "icon_source": "https://deadlock.wiki/File:Ethereal_Shift.png"
+    },
+    {
+      "name": "Focus Lens",
+      "id": "focus-lens",
+      "category": "Spirit",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Focus_Lens",
+      "icon": "recommender/wiki/items/focus-lens.png",
+      "icon_source": "https://deadlock.wiki/File:Focus_Lens.png"
+    },
+    {
+      "name": "Lightning Scroll",
+      "id": "lightning-scroll",
+      "category": "Spirit",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Lightning_Scroll",
+      "icon": "recommender/wiki/items/lightning-scroll.png",
+      "icon_source": "https://deadlock.wiki/File:Lightning_Scroll.png"
+    },
+    {
+      "name": "Magic Carpet",
+      "id": "magic-carpet",
+      "category": "Spirit",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Magic_Carpet",
+      "icon": "recommender/wiki/items/magic-carpet.png",
+      "icon_source": "https://deadlock.wiki/File:Magic_Carpet.png"
+    },
+    {
+      "name": "Mercurial Magnum",
+      "id": "mercurial-magnum",
+      "category": "Spirit",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Mercurial_Magnum",
+      "icon": "recommender/wiki/items/mercurial-magnum.png",
+      "icon_source": "https://deadlock.wiki/File:Mercurial_Magnum.png"
+    },
+    {
+      "name": "Mystic Reverb",
+      "id": "mystic-reverb",
+      "category": "Spirit",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Mystic_Reverb",
+      "icon": "recommender/wiki/items/mystic-reverb.png",
+      "icon_source": "https://deadlock.wiki/File:Mystic_Reverb.png"
+    },
+    {
+      "name": "Refresher",
+      "id": "refresher",
+      "category": "Spirit",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Refresher",
+      "icon": "recommender/wiki/items/refresher.png",
+      "icon_source": "https://deadlock.wiki/File:Refresher.png"
+    },
+    {
+      "name": "Scourge",
+      "id": "scourge",
+      "category": "Spirit",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Scourge",
+      "icon": "recommender/wiki/items/scourge.png",
+      "icon_source": "https://deadlock.wiki/File:Scourge.png"
+    },
+    {
+      "name": "Spirit Burn",
+      "id": "spirit-burn",
+      "category": "Spirit",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Spirit_Burn",
+      "icon": "recommender/wiki/items/spirit-burn.png",
+      "icon_source": "https://deadlock.wiki/File:Spirit_Burn.png"
+    },
+    {
+      "name": "Transcendent Cooldown",
+      "id": "transcendent-cooldown",
+      "category": "Spirit",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Transcendent_Cooldown",
+      "icon": "recommender/wiki/items/transcendent-cooldown.png",
+      "icon_source": "https://deadlock.wiki/File:Transcendent_Cooldown.png"
+    },
+    {
+      "name": "Vortex Web",
+      "id": "vortex-web",
+      "category": "Spirit",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Vortex_Web",
+      "icon": "recommender/wiki/items/vortex-web.png",
+      "icon_source": "https://deadlock.wiki/File:Vortex_Web.png"
+    },
+    {
+      "name": "Frostbite Charm",
+      "id": "frostbite-charm",
+      "category": "Spirit",
+      "tier": 5,
+      "mode": "Street Brawl",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Frostbite_Charm",
+      "icon": "recommender/wiki/items/frostbite-charm.png",
+      "icon_source": "https://deadlock.wiki/File:Frostbite_Charm.png"
+    },
+    {
+      "name": "Mystic Conduit",
+      "id": "mystic-conduit",
+      "category": "Spirit",
+      "tier": 5,
+      "mode": "Street Brawl",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Mystic_Conduit",
+      "icon": "recommender/wiki/items/mystic-conduit.png",
+      "icon_source": "https://deadlock.wiki/File:Mystic_Conduit.png"
+    },
+    {
+      "name": "Mystical Piano",
+      "id": "mystical-piano",
+      "category": "Spirit",
+      "tier": 5,
+      "mode": "Street Brawl",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Mystical_Piano",
+      "icon": "recommender/wiki/items/mystical-piano.png",
+      "icon_source": "https://deadlock.wiki/File:Mystical_Piano.png"
+    },
+    {
+      "name": "Omnicharge Signet",
+      "id": "omnicharge-signet",
+      "category": "Spirit",
+      "tier": 5,
+      "mode": "Street Brawl",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Omnicharge_Signet",
+      "icon": "recommender/wiki/items/omnicharge-signet.png",
+      "icon_source": "https://deadlock.wiki/File:Omnicharge_Signet.png"
+    },
+    {
+      "name": "Prism Blast",
+      "id": "prism-blast",
+      "category": "Spirit",
+      "tier": 5,
+      "mode": "Street Brawl",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Prism_Blast",
+      "icon": "recommender/wiki/items/prism-blast.png",
+      "icon_source": "https://deadlock.wiki/File:Prism_Blast.png"
+    },
+    {
+      "name": "Shrink Ray",
+      "id": "shrink-ray",
+      "category": "Spirit",
+      "tier": 5,
+      "mode": "Street Brawl",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Shrink_Ray",
+      "icon": "recommender/wiki/items/shrink-ray.png",
+      "icon_source": "https://deadlock.wiki/File:Shrink_Ray.png"
+    },
+    {
+      "name": "Unstable Concoction",
+      "id": "unstable-concoction",
+      "category": "Spirit",
+      "tier": 5,
+      "mode": "Street Brawl",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Unstable_Concoction",
+      "icon": "recommender/wiki/items/unstable-concoction.png",
+      "icon_source": "https://deadlock.wiki/File:Unstable_Concoction.png"
+    },
+    {
+      "name": "Extra Health",
+      "id": "extra-health",
+      "category": "Vitality",
+      "tier": 1,
+      "mode": "Standard",
+      "cost": 800,
+      "wiki_url": "https://deadlock.wiki/Extra_Health",
+      "icon": "recommender/wiki/items/extra-health.png",
+      "icon_source": "https://deadlock.wiki/File:Extra_Health.png"
+    },
+    {
+      "name": "Extra Regen",
+      "id": "extra-regen",
+      "category": "Vitality",
+      "tier": 1,
+      "mode": "Standard",
+      "cost": 800,
+      "wiki_url": "https://deadlock.wiki/Extra_Regen",
+      "icon": "recommender/wiki/items/extra-regen.png",
+      "icon_source": "https://deadlock.wiki/File:Extra_Regen.png"
+    },
+    {
+      "name": "Extra Stamina",
+      "id": "extra-stamina",
+      "category": "Vitality",
+      "tier": 1,
+      "mode": "Standard",
+      "cost": 800,
+      "wiki_url": "https://deadlock.wiki/Extra_Stamina",
+      "icon": "recommender/wiki/items/extra-stamina.png",
+      "icon_source": "https://deadlock.wiki/File:Extra_Stamina.png"
+    },
+    {
+      "name": "Grit",
+      "id": "grit",
+      "category": "Vitality",
+      "tier": 1,
+      "mode": "Standard",
+      "cost": 800,
+      "wiki_url": "https://deadlock.wiki/Grit",
+      "icon": "recommender/wiki/items/grit.png",
+      "icon_source": "https://deadlock.wiki/File:Grit.png"
+    },
+    {
+      "name": "Healing Rite",
+      "id": "healing-rite",
+      "category": "Vitality",
+      "tier": 1,
+      "mode": "Standard",
+      "cost": 800,
+      "wiki_url": "https://deadlock.wiki/Healing_Rite",
+      "icon": "recommender/wiki/items/healing-rite.png",
+      "icon_source": "https://deadlock.wiki/File:Healing_Rite.png"
+    },
+    {
+      "name": "Melee Lifesteal",
+      "id": "melee-lifesteal",
+      "category": "Vitality",
+      "tier": 1,
+      "mode": "Standard",
+      "cost": 800,
+      "wiki_url": "https://deadlock.wiki/Melee_Lifesteal",
+      "icon": "recommender/wiki/items/melee-lifesteal.png",
+      "icon_source": "https://deadlock.wiki/File:Melee_Lifesteal.png"
+    },
+    {
+      "name": "Rebuttal",
+      "id": "rebuttal",
+      "category": "Vitality",
+      "tier": 1,
+      "mode": "Standard",
+      "cost": 800,
+      "wiki_url": "https://deadlock.wiki/Rebuttal",
+      "icon": "recommender/wiki/items/rebuttal.png",
+      "icon_source": "https://deadlock.wiki/File:Rebuttal.png"
+    },
+    {
+      "name": "Sprint Boots",
+      "id": "sprint-boots",
+      "category": "Vitality",
+      "tier": 1,
+      "mode": "Standard",
+      "cost": 800,
+      "wiki_url": "https://deadlock.wiki/Sprint_Boots",
+      "icon": "recommender/wiki/items/sprint-boots.png",
+      "icon_source": "https://deadlock.wiki/File:Sprint_Boots.png"
+    },
+    {
+      "name": "Battle Vest",
+      "id": "battle-vest",
+      "category": "Vitality",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Battle_Vest",
+      "icon": "recommender/wiki/items/battle-vest.png",
+      "icon_source": "https://deadlock.wiki/File:Battle_Vest.png"
+    },
+    {
+      "name": "Bullet Lifesteal",
+      "id": "bullet-lifesteal",
+      "category": "Vitality",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Bullet_Lifesteal_(item)",
+      "icon": "recommender/wiki/items/bullet-lifesteal.png",
+      "icon_source": "https://deadlock.wiki/File:Bullet_Lifesteal.png"
+    },
+    {
+      "name": "Debuff Reducer",
+      "id": "debuff-reducer",
+      "category": "Vitality",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Debuff_Reducer",
+      "icon": "recommender/wiki/items/debuff-reducer.png",
+      "icon_source": "https://deadlock.wiki/File:Debuff_Reducer.png"
+    },
+    {
+      "name": "Enchanter's Emblem",
+      "id": "enchanter-s-emblem",
+      "category": "Vitality",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Enchanter's_Emblem",
+      "icon": "recommender/wiki/items/enchanter-s-emblem.png",
+      "icon_source": "https://deadlock.wiki/File:Enchanter's_Emblem.png"
+    },
+    {
+      "name": "Enduring Speed",
+      "id": "enduring-speed",
+      "category": "Vitality",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Enduring_Speed",
+      "icon": "recommender/wiki/items/enduring-speed.png",
+      "icon_source": "https://deadlock.wiki/File:Enduring_Speed.png"
+    },
+    {
+      "name": "Guardian Ward",
+      "id": "guardian-ward",
+      "category": "Vitality",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Guardian_Ward",
+      "icon": "recommender/wiki/items/guardian-ward.png",
+      "icon_source": "https://deadlock.wiki/File:Guardian_Ward.png"
+    },
+    {
+      "name": "Healbane",
+      "id": "healbane",
+      "category": "Vitality",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Healbane",
+      "icon": "recommender/wiki/items/healbane.png",
+      "icon_source": "https://deadlock.wiki/File:Healbane.png"
+    },
+    {
+      "name": "Healing Booster",
+      "id": "healing-booster",
+      "category": "Vitality",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Healing_Booster",
+      "icon": "recommender/wiki/items/healing-booster.png",
+      "icon_source": "https://deadlock.wiki/File:Healing_Booster.png"
+    },
+    {
+      "name": "Reactive Barrier",
+      "id": "reactive-barrier",
+      "category": "Vitality",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Reactive_Barrier",
+      "icon": "recommender/wiki/items/reactive-barrier.png",
+      "icon_source": "https://deadlock.wiki/File:Reactive_Barrier.png"
+    },
+    {
+      "name": "Restorative Locket",
+      "id": "restorative-locket",
+      "category": "Vitality",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Restorative_Locket",
+      "icon": "recommender/wiki/items/restorative-locket.png",
+      "icon_source": "https://deadlock.wiki/File:Restorative_Locket.png"
+    },
+    {
+      "name": "Return Fire",
+      "id": "return-fire",
+      "category": "Vitality",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Return_Fire",
+      "icon": "recommender/wiki/items/return-fire.png",
+      "icon_source": "https://deadlock.wiki/File:Return_Fire.png"
+    },
+    {
+      "name": "Spirit Lifesteal",
+      "id": "spirit-lifesteal",
+      "category": "Vitality",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Spirit_Lifesteal_(item)",
+      "icon": "recommender/wiki/items/spirit-lifesteal.png",
+      "icon_source": "https://deadlock.wiki/File:Spirit_Lifesteal.png"
+    },
+    {
+      "name": "Spirit Shielding",
+      "id": "spirit-shielding",
+      "category": "Vitality",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Spirit_Shielding",
+      "icon": "recommender/wiki/items/spirit-shielding.png",
+      "icon_source": "https://deadlock.wiki/File:Spirit_Shielding.png"
+    },
+    {
+      "name": "Trophy Collector",
+      "id": "trophy-collector",
+      "category": "Vitality",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Trophy_Collector",
+      "icon": "recommender/wiki/items/trophy-collector.png",
+      "icon_source": "https://deadlock.wiki/File:Trophy_Collector.png"
+    },
+    {
+      "name": "Weapon Shielding",
+      "id": "weapon-shielding",
+      "category": "Vitality",
+      "tier": 2,
+      "mode": "Standard",
+      "cost": 1600,
+      "wiki_url": "https://deadlock.wiki/Weapon_Shielding",
+      "icon": "recommender/wiki/items/weapon-shielding.png",
+      "icon_source": "https://deadlock.wiki/File:Weapon_Shielding.png"
+    },
+    {
+      "name": "Bullet Resilience",
+      "id": "bullet-resilience",
+      "category": "Vitality",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Bullet_Resilience",
+      "icon": "recommender/wiki/items/bullet-resilience.png",
+      "icon_source": "https://deadlock.wiki/File:Bullet_Resilience.png"
+    },
+    {
+      "name": "Counterspell",
+      "id": "counterspell",
+      "category": "Vitality",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Counterspell",
+      "icon": "recommender/wiki/items/counterspell.png",
+      "icon_source": "https://deadlock.wiki/File:Counterspell.png"
+    },
+    {
+      "name": "Dispel Magic",
+      "id": "dispel-magic",
+      "category": "Vitality",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Dispel_Magic",
+      "icon": "recommender/wiki/items/dispel-magic.png",
+      "icon_source": "https://deadlock.wiki/File:Dispel_Magic.png"
+    },
+    {
+      "name": "Fortitude",
+      "id": "fortitude",
+      "category": "Vitality",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Fortitude",
+      "icon": "recommender/wiki/items/fortitude.png",
+      "icon_source": "https://deadlock.wiki/File:Fortitude.png"
+    },
+    {
+      "name": "Fury Trance",
+      "id": "fury-trance",
+      "category": "Vitality",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Fury_Trance",
+      "icon": "recommender/wiki/items/fury-trance.png",
+      "icon_source": "https://deadlock.wiki/File:Fury_Trance.png"
+    },
+    {
+      "name": "Healing Nova",
+      "id": "healing-nova",
+      "category": "Vitality",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Healing_Nova",
+      "icon": "recommender/wiki/items/healing-nova.png",
+      "icon_source": "https://deadlock.wiki/File:Healing_Nova.png"
+    },
+    {
+      "name": "Lifestrike",
+      "id": "lifestrike",
+      "category": "Vitality",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Lifestrike",
+      "icon": "recommender/wiki/items/lifestrike.png",
+      "icon_source": "https://deadlock.wiki/File:Lifestrike.png"
+    },
+    {
+      "name": "Majestic Leap",
+      "id": "majestic-leap",
+      "category": "Vitality",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Majestic_Leap",
+      "icon": "recommender/wiki/items/majestic-leap.png",
+      "icon_source": "https://deadlock.wiki/File:Majestic_Leap.png"
+    },
+    {
+      "name": "Metal Skin",
+      "id": "metal-skin",
+      "category": "Vitality",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Metal_Skin",
+      "icon": "recommender/wiki/items/metal-skin.png",
+      "icon_source": "https://deadlock.wiki/File:Metal_Skin.png"
+    },
+    {
+      "name": "Rescue Beam",
+      "id": "rescue-beam",
+      "category": "Vitality",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Rescue_Beam",
+      "icon": "recommender/wiki/items/rescue-beam.png",
+      "icon_source": "https://deadlock.wiki/File:Rescue_Beam.png"
+    },
+    {
+      "name": "Spirit Resilience",
+      "id": "spirit-resilience",
+      "category": "Vitality",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Spirit_Resilience",
+      "icon": "recommender/wiki/items/spirit-resilience.png",
+      "icon_source": "https://deadlock.wiki/File:Spirit_Resilience.png"
+    },
+    {
+      "name": "Stamina Mastery",
+      "id": "stamina-mastery",
+      "category": "Vitality",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Stamina_Mastery",
+      "icon": "recommender/wiki/items/stamina-mastery.png",
+      "icon_source": "https://deadlock.wiki/File:Stamina_Mastery.png"
+    },
+    {
+      "name": "Veil Walker",
+      "id": "veil-walker",
+      "category": "Vitality",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Veil_Walker",
+      "icon": "recommender/wiki/items/veil-walker.png",
+      "icon_source": "https://deadlock.wiki/File:Veil_Walker.png"
+    },
+    {
+      "name": "Warp Stone",
+      "id": "warp-stone",
+      "category": "Vitality",
+      "tier": 3,
+      "mode": "Standard",
+      "cost": 3200,
+      "wiki_url": "https://deadlock.wiki/Warp_Stone",
+      "icon": "recommender/wiki/items/warp-stone.png",
+      "icon_source": "https://deadlock.wiki/File:Warp_Stone.png"
+    },
+    {
+      "name": "Cheat Death",
+      "id": "cheat-death",
+      "category": "Vitality",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Cheat_Death",
+      "icon": "recommender/wiki/items/cheat-death.png",
+      "icon_source": "https://deadlock.wiki/File:Cheat_Death.png"
+    },
+    {
+      "name": "Colossus",
+      "id": "colossus",
+      "category": "Vitality",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Colossus",
+      "icon": "recommender/wiki/items/colossus.png",
+      "icon_source": "https://deadlock.wiki/File:Colossus.png"
+    },
+    {
+      "name": "Divine Barrier",
+      "id": "divine-barrier",
+      "category": "Vitality",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Divine_Barrier",
+      "icon": "recommender/wiki/items/divine-barrier.png",
+      "icon_source": "https://deadlock.wiki/File:Divine_Barrier.png"
+    },
+    {
+      "name": "Diviner's Kevlar",
+      "id": "diviner-s-kevlar",
+      "category": "Vitality",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Diviner's_Kevlar",
+      "icon": "recommender/wiki/items/diviner-s-kevlar.png",
+      "icon_source": "https://deadlock.wiki/File:Diviner's_Kevlar.png"
+    },
+    {
+      "name": "Healing Tempo",
+      "id": "healing-tempo",
+      "category": "Vitality",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Healing_Tempo",
+      "icon": "recommender/wiki/items/healing-tempo.png",
+      "icon_source": "https://deadlock.wiki/File:Healing_Tempo.png"
+    },
+    {
+      "name": "Indomitable",
+      "id": "indomitable",
+      "category": "Vitality",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Indomitable",
+      "icon": "recommender/wiki/items/indomitable.png",
+      "icon_source": "https://deadlock.wiki/File:Indomitable.png"
+    },
+    {
+      "name": "Infuser",
+      "id": "infuser",
+      "category": "Vitality",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Infuser",
+      "icon": "recommender/wiki/items/infuser.png",
+      "icon_source": "https://deadlock.wiki/File:Infuser.png"
+    },
+    {
+      "name": "Inhibitor",
+      "id": "inhibitor",
+      "category": "Vitality",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Inhibitor",
+      "icon": "recommender/wiki/items/inhibitor.png",
+      "icon_source": "https://deadlock.wiki/File:Inhibitor.png"
+    },
+    {
+      "name": "Juggernaut",
+      "id": "juggernaut",
+      "category": "Vitality",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Juggernaut",
+      "icon": "recommender/wiki/items/juggernaut.png",
+      "icon_source": "https://deadlock.wiki/File:Juggernaut.png"
+    },
+    {
+      "name": "Leech",
+      "id": "leech",
+      "category": "Vitality",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Leech",
+      "icon": "recommender/wiki/items/leech.png",
+      "icon_source": "https://deadlock.wiki/File:Leech.png"
+    },
+    {
+      "name": "Phantom Strike",
+      "id": "phantom-strike",
+      "category": "Vitality",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Phantom_Strike",
+      "icon": "recommender/wiki/items/phantom-strike.png",
+      "icon_source": "https://deadlock.wiki/File:Phantom_Strike.png"
+    },
+    {
+      "name": "Plated Armor",
+      "id": "plated-armor",
+      "category": "Vitality",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Plated_Armor",
+      "icon": "recommender/wiki/items/plated-armor.png",
+      "icon_source": "https://deadlock.wiki/File:Plated_Armor.png"
+    },
+    {
+      "name": "Siphon Bullets",
+      "id": "siphon-bullets",
+      "category": "Vitality",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Siphon_Bullets",
+      "icon": "recommender/wiki/items/siphon-bullets.png",
+      "icon_source": "https://deadlock.wiki/File:Siphon_Bullets.png"
+    },
+    {
+      "name": "Spellbreaker",
+      "id": "spellbreaker",
+      "category": "Vitality",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Spellbreaker",
+      "icon": "recommender/wiki/items/spellbreaker.png",
+      "icon_source": "https://deadlock.wiki/File:Spellbreaker.png"
+    },
+    {
+      "name": "Unstoppable",
+      "id": "unstoppable",
+      "category": "Vitality",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Unstoppable",
+      "icon": "recommender/wiki/items/unstoppable.png",
+      "icon_source": "https://deadlock.wiki/File:Unstoppable.png"
+    },
+    {
+      "name": "Vampiric Burst",
+      "id": "vampiric-burst",
+      "category": "Vitality",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Vampiric_Burst",
+      "icon": "recommender/wiki/items/vampiric-burst.png",
+      "icon_source": "https://deadlock.wiki/File:Vampiric_Burst.png"
+    },
+    {
+      "name": "Witchmail",
+      "id": "witchmail",
+      "category": "Vitality",
+      "tier": 4,
+      "mode": "Standard",
+      "cost": 6400,
+      "wiki_url": "https://deadlock.wiki/Witchmail",
+      "icon": "recommender/wiki/items/witchmail.png",
+      "icon_source": "https://deadlock.wiki/File:Witchmail.png"
+    },
+    {
+      "name": "Celestial Blessing",
+      "id": "celestial-blessing",
+      "category": "Vitality",
+      "tier": 5,
+      "mode": "Street Brawl",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Celestial_Blessing",
+      "icon": "recommender/wiki/items/celestial-blessing.png",
+      "icon_source": "https://deadlock.wiki/File:Celestial_Blessing.png"
+    },
+    {
+      "name": "Cloak of Opportunity",
+      "id": "cloak-of-opportunity",
+      "category": "Vitality",
+      "tier": 5,
+      "mode": "Street Brawl",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Cloak_of_Opportunity",
+      "icon": "recommender/wiki/items/cloak-of-opportunity.png",
+      "icon_source": "https://deadlock.wiki/File:Cloak_of_Opportunity.png"
+    },
+    {
+      "name": "Electric Slippers",
+      "id": "electric-slippers",
+      "category": "Vitality",
+      "tier": 5,
+      "mode": "Street Brawl",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Electric_Slippers",
+      "icon": "recommender/wiki/items/electric-slippers.png",
+      "icon_source": "https://deadlock.wiki/File:Electric_Slippers.png"
+    },
+    {
+      "name": "Eternal Gift",
+      "id": "eternal-gift",
+      "category": "Vitality",
+      "tier": 5,
+      "mode": "Street Brawl",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Eternal_Gift",
+      "icon": "recommender/wiki/items/eternal-gift.png",
+      "icon_source": "https://deadlock.wiki/File:Eternal_Gift.png"
+    },
+    {
+      "name": "Nullification Burst",
+      "id": "nullification-burst",
+      "category": "Vitality",
+      "tier": 5,
+      "mode": "Street Brawl",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Nullification_Burst",
+      "icon": "recommender/wiki/items/nullification-burst.png",
+      "icon_source": "https://deadlock.wiki/File:Nullification_Burst.png"
+    },
+    {
+      "name": "Seraphim Wings",
+      "id": "seraphim-wings",
+      "category": "Vitality",
+      "tier": 5,
+      "mode": "Street Brawl",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Seraphim_Wings",
+      "icon": "recommender/wiki/items/seraphim-wings.png",
+      "icon_source": "https://deadlock.wiki/File:Seraphim_Wings.png"
+    },
+    {
+      "name": "Shadow Strike",
+      "id": "shadow-strike",
+      "category": "Vitality",
+      "tier": 5,
+      "mode": "Street Brawl",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Shadow_Strike",
+      "icon": "recommender/wiki/items/shadow-strike.png",
+      "icon_source": "https://deadlock.wiki/File:Shadow_Strike.png"
+    },
+    {
+      "name": "Christmas Cracker",
+      "id": "christmas-cracker",
+      "category": "Weapon",
+      "tier": 1,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Christmas_Cracker",
+      "icon": "recommender/wiki/items/christmas-cracker.png",
+      "icon_source": "https://deadlock.wiki/File:Christmas_Cracker.png"
+    },
+    {
+      "name": "Hand Warmers",
+      "id": "hand-warmers",
+      "category": "Weapon",
+      "tier": 1,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Hand_Warmers",
+      "icon": "recommender/wiki/items/hand-warmers.png",
+      "icon_source": "https://deadlock.wiki/File:Hand_Warmers.png"
+    },
+    {
+      "name": "Icicle Rounds",
+      "id": "icicle-rounds",
+      "category": "Weapon",
+      "tier": 1,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Icicle_Rounds",
+      "icon": "recommender/wiki/items/icicle-rounds.png",
+      "icon_source": "https://deadlock.wiki/File:Icicle_Rounds.png"
+    },
+    {
+      "name": "Lump of Coal",
+      "id": "lump-of-coal",
+      "category": "Weapon",
+      "tier": 1,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Lump_of_Coal",
+      "icon": "recommender/wiki/items/lump-of-coal.png",
+      "icon_source": "https://deadlock.wiki/File:Lump_of_Coal.png"
+    },
+    {
+      "name": "Stocking Stuffer",
+      "id": "stocking-stuffer",
+      "category": "Weapon",
+      "tier": 1,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Stocking_Stuffer",
+      "icon": "recommender/wiki/items/stocking-stuffer.png",
+      "icon_source": "https://deadlock.wiki/File:Stocking_Stuffer.png"
+    },
+    {
+      "name": "Boxing Day",
+      "id": "boxing-day",
+      "category": "Weapon",
+      "tier": 2,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Boxing_Day",
+      "icon": "recommender/wiki/items/boxing-day.png",
+      "icon_source": "https://deadlock.wiki/File:Boxing_Day.png"
+    },
+    {
+      "name": "Gift of the Magi",
+      "id": "gift-of-the-magi",
+      "category": "Weapon",
+      "tier": 2,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Gift_of_the_Magi",
+      "icon": "recommender/wiki/items/gift-of-the-magi.png",
+      "icon_source": "https://deadlock.wiki/File:Gift_of_the_Magi.png"
+    },
+    {
+      "name": "Sleigh Bell",
+      "id": "sleigh-bell",
+      "category": "Weapon",
+      "tier": 2,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Sleigh_Bell",
+      "icon": "recommender/wiki/items/sleigh-bell.png",
+      "icon_source": "https://deadlock.wiki/File:Sleigh_Bell.png"
+    },
+    {
+      "name": "Snow Shovel",
+      "id": "snow-shovel",
+      "category": "Weapon",
+      "tier": 2,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Snow_Shovel",
+      "icon": "recommender/wiki/items/snow-shovel.png",
+      "icon_source": "https://deadlock.wiki/File:Snow_Shovel.png"
+    },
+    {
+      "name": "Snowblind",
+      "id": "snowblind",
+      "category": "Weapon",
+      "tier": 2,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Snowblind",
+      "icon": "recommender/wiki/items/snowblind.png",
+      "icon_source": "https://deadlock.wiki/File:Snowblind.png"
+    },
+    {
+      "name": "Yule Log",
+      "id": "yule-log",
+      "category": "Weapon",
+      "tier": 2,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Yule_Log",
+      "icon": "recommender/wiki/items/yule-log.png",
+      "icon_source": "https://deadlock.wiki/File:Yule_Log.png"
+    },
+    {
+      "name": "Naughty List",
+      "id": "naughty-list",
+      "category": "Weapon",
+      "tier": 3,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Naughty_List",
+      "icon": "recommender/wiki/items/naughty-list.png",
+      "icon_source": "https://deadlock.wiki/File:Naughty_List.png"
+    },
+    {
+      "name": "New Year's Countdown",
+      "id": "new-year-s-countdown",
+      "category": "Weapon",
+      "tier": 3,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/New_Year's_Countdown",
+      "icon": "recommender/wiki/items/new-year-s-countdown.png",
+      "icon_source": "https://deadlock.wiki/File:New_Year's_Countdown.png"
+    },
+    {
+      "name": "Nutcracker",
+      "id": "nutcracker",
+      "category": "Weapon",
+      "tier": 3,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Nutcracker",
+      "icon": "recommender/wiki/items/nutcracker.png",
+      "icon_source": "https://deadlock.wiki/File:Nutcracker.png"
+    },
+    {
+      "name": "Scrooge's Ledger",
+      "id": "scrooge-s-ledger",
+      "category": "Weapon",
+      "tier": 3,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Scrooge's_Ledger",
+      "icon": "recommender/wiki/items/scrooge-s-ledger.png",
+      "icon_source": "https://deadlock.wiki/File:Scrooge's_Ledger.png"
+    },
+    {
+      "name": "Secret Santa",
+      "id": "secret-santa",
+      "category": "Weapon",
+      "tier": 3,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Secret_Santa",
+      "icon": "recommender/wiki/items/secret-santa.png",
+      "icon_source": "https://deadlock.wiki/File:Secret_Santa.png"
+    },
+    {
+      "name": "Two Turtle Doves",
+      "id": "two-turtle-doves",
+      "category": "Weapon",
+      "tier": 3,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Two_Turtle_Doves",
+      "icon": "recommender/wiki/items/two-turtle-doves.png",
+      "icon_source": "https://deadlock.wiki/File:Two_Turtle_Doves.png"
+    },
+    {
+      "name": "Candy Cane Hook",
+      "id": "candy-cane-hook",
+      "category": "Weapon",
+      "tier": 4,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Candy_Cane_Hook",
+      "icon": "recommender/wiki/items/candy-cane-hook.png",
+      "icon_source": "https://deadlock.wiki/File:Candy_Cane_Hook.png"
+    },
+    {
+      "name": "Deep Freeze Rounds",
+      "id": "deep-freeze-rounds",
+      "category": "Weapon",
+      "tier": 4,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Deep_Freeze_Rounds",
+      "icon": "recommender/wiki/items/deep-freeze-rounds.png",
+      "icon_source": "https://deadlock.wiki/File:Deep_Freeze_Rounds.png"
+    },
+    {
+      "name": "Ghost of Christmas Yet To Come",
+      "id": "ghost-of-christmas-yet-to-come",
+      "category": "Weapon",
+      "tier": 4,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Ghost_of_Christmas_Yet_To_Come",
+      "icon": "recommender/wiki/items/ghost-of-christmas-yet-to-come.png",
+      "icon_source": "https://deadlock.wiki/File:Ghost_of_Christmas_Yet_To_Come.png"
+    },
+    {
+      "name": "Popgun",
+      "id": "popgun",
+      "category": "Weapon",
+      "tier": 4,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Popgun",
+      "icon": "recommender/wiki/items/popgun.png",
+      "icon_source": "https://deadlock.wiki/File:Popgun.png"
+    },
+    {
+      "name": "To All A Good Night",
+      "id": "to-all-a-good-night",
+      "category": "Weapon",
+      "tier": 4,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/To_All_A_Good_Night",
+      "icon": "recommender/wiki/items/to-all-a-good-night.png",
+      "icon_source": "https://deadlock.wiki/File:To_All_A_Good_Night.png"
+    },
+    {
+      "name": "Jack-in-the-Box",
+      "id": "jack-in-the-box",
+      "category": "Spirit",
+      "tier": 1,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Jack-in-the-Box",
+      "icon": "recommender/wiki/items/jack-in-the-box.png",
+      "icon_source": "https://deadlock.wiki/File:Jack-in-the-Box.png"
+    },
+    {
+      "name": "Peppermint",
+      "id": "peppermint",
+      "category": "Spirit",
+      "tier": 1,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Peppermint",
+      "icon": "recommender/wiki/items/peppermint.png",
+      "icon_source": "https://deadlock.wiki/File:Peppermint.png"
+    },
+    {
+      "name": "Snow Day",
+      "id": "snow-day",
+      "category": "Spirit",
+      "tier": 1,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Snow_Day",
+      "icon": "recommender/wiki/items/snow-day.png",
+      "icon_source": "https://deadlock.wiki/File:Snow_Day.png"
+    },
+    {
+      "name": "Sugar Cookie",
+      "id": "sugar-cookie",
+      "category": "Spirit",
+      "tier": 1,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Sugar_Cookie",
+      "icon": "recommender/wiki/items/sugar-cookie.png",
+      "icon_source": "https://deadlock.wiki/File:Sugar_Cookie.png"
+    },
+    {
+      "name": "Wind-Up Toy",
+      "id": "wind-up-toy",
+      "category": "Spirit",
+      "tier": 1,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Wind-Up_Toy",
+      "icon": "recommender/wiki/items/wind-up-toy.png",
+      "icon_source": "https://deadlock.wiki/File:Wind-Up_Toy.png"
+    },
+    {
+      "name": "Advent Calendar",
+      "id": "advent-calendar",
+      "category": "Spirit",
+      "tier": 2,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Advent_Calendar",
+      "icon": "recommender/wiki/items/advent-calendar.png",
+      "icon_source": "https://deadlock.wiki/File:Advent_Calendar.png"
+    },
+    {
+      "name": "Icicle Drop",
+      "id": "icicle-drop",
+      "category": "Spirit",
+      "tier": 2,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Icicle_Drop",
+      "icon": "recommender/wiki/items/icicle-drop.png",
+      "icon_source": "https://deadlock.wiki/File:Icicle_Drop.png"
+    },
+    {
+      "name": "Santa's Workshop",
+      "id": "santa-s-workshop",
+      "category": "Spirit",
+      "tier": 2,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Santa's_Workshop",
+      "icon": "recommender/wiki/items/santa-s-workshop.png",
+      "icon_source": "https://deadlock.wiki/File:Santa's_Workshop.png"
+    },
+    {
+      "name": "Six Geese A-Laying",
+      "id": "six-geese-a-laying",
+      "category": "Spirit",
+      "tier": 2,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Six_Geese_A-Laying",
+      "icon": "recommender/wiki/items/six-geese-a-laying.png",
+      "icon_source": "https://deadlock.wiki/File:Six_Geese_A-Laying.png"
+    },
+    {
+      "name": "Wish You Were Here",
+      "id": "wish-you-were-here",
+      "category": "Spirit",
+      "tier": 2,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Wish_You_Were_Here",
+      "icon": "recommender/wiki/items/wish-you-were-here.png",
+      "icon_source": "https://deadlock.wiki/File:Wish_You_Were_Here.png"
+    },
+    {
+      "name": "Christmas Snare",
+      "id": "christmas-snare",
+      "category": "Spirit",
+      "tier": 3,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Christmas_Snare",
+      "icon": "recommender/wiki/items/christmas-snare.png",
+      "icon_source": "https://deadlock.wiki/File:Christmas_Snare.png"
+    },
+    {
+      "name": "North Wind",
+      "id": "north-wind",
+      "category": "Spirit",
+      "tier": 3,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/North_Wind",
+      "icon": "recommender/wiki/items/north-wind.png",
+      "icon_source": "https://deadlock.wiki/File:North_Wind.png"
+    },
+    {
+      "name": "Not A Snowman",
+      "id": "not-a-snowman",
+      "category": "Spirit",
+      "tier": 3,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Not_A_Snowman",
+      "icon": "recommender/wiki/items/not-a-snowman.png",
+      "icon_source": "https://deadlock.wiki/File:Not_A_Snowman.png"
+    },
+    {
+      "name": "Rolling Snowball",
+      "id": "rolling-snowball",
+      "category": "Spirit",
+      "tier": 3,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Rolling_Snowball",
+      "icon": "recommender/wiki/items/rolling-snowball.png",
+      "icon_source": "https://deadlock.wiki/File:Rolling_Snowball.png"
+    },
+    {
+      "name": "Stroke of Midnight",
+      "id": "stroke-of-midnight",
+      "category": "Spirit",
+      "tier": 3,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Stroke_of_Midnight",
+      "icon": "recommender/wiki/items/stroke-of-midnight.png",
+      "icon_source": "https://deadlock.wiki/File:Stroke_of_Midnight.png"
+    },
+    {
+      "name": "White Elephant",
+      "id": "white-elephant",
+      "category": "Spirit",
+      "tier": 3,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/White_Elephant",
+      "icon": "recommender/wiki/items/white-elephant.png",
+      "icon_source": "https://deadlock.wiki/File:White_Elephant.png"
+    },
+    {
+      "name": "Ghost of Christmas Present",
+      "id": "ghost-of-christmas-present",
+      "category": "Spirit",
+      "tier": 4,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Ghost_of_Christmas_Present",
+      "icon": "recommender/wiki/items/ghost-of-christmas-present.png",
+      "icon_source": "https://deadlock.wiki/File:Ghost_of_Christmas_Present.png"
+    },
+    {
+      "name": "Krampusnacht",
+      "id": "krampusnacht",
+      "category": "Spirit",
+      "tier": 4,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Krampusnacht",
+      "icon": "recommender/wiki/items/krampusnacht.png",
+      "icon_source": "https://deadlock.wiki/File:Krampusnacht.png"
+    },
+    {
+      "name": "Letter to Santa",
+      "id": "letter-to-santa",
+      "category": "Spirit",
+      "tier": 4,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Letter_to_Santa",
+      "icon": "recommender/wiki/items/letter-to-santa.png",
+      "icon_source": "https://deadlock.wiki/File:Letter_to_Santa.png"
+    },
+    {
+      "name": "Second Helpings",
+      "id": "second-helpings",
+      "category": "Spirit",
+      "tier": 4,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Second_Helpings",
+      "icon": "recommender/wiki/items/second-helpings.png",
+      "icon_source": "https://deadlock.wiki/File:Second_Helpings.png"
+    },
+    {
+      "name": "Shake The Globe",
+      "id": "shake-the-globe",
+      "category": "Spirit",
+      "tier": 4,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Shake_The_Globe",
+      "icon": "recommender/wiki/items/shake-the-globe.png",
+      "icon_source": "https://deadlock.wiki/File:Shake_The_Globe.png"
+    },
+    {
+      "name": "Star of Wonder",
+      "id": "star-of-wonder",
+      "category": "Spirit",
+      "tier": 4,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Star_of_Wonder",
+      "icon": "recommender/wiki/items/star-of-wonder.png",
+      "icon_source": "https://deadlock.wiki/File:Star_of_Wonder.png"
+    },
+    {
+      "name": "Charity Kettle",
+      "id": "charity-kettle",
+      "category": "Vitality",
+      "tier": 1,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Charity_Kettle",
+      "icon": "recommender/wiki/items/charity-kettle.png",
+      "icon_source": "https://deadlock.wiki/File:Charity_Kettle.png"
+    },
+    {
+      "name": "Gingerbread Man",
+      "id": "gingerbread-man",
+      "category": "Vitality",
+      "tier": 1,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Gingerbread_Man",
+      "icon": "recommender/wiki/items/gingerbread-man.png",
+      "icon_source": "https://deadlock.wiki/File:Gingerbread_Man.png"
+    },
+    {
+      "name": "No Peeking",
+      "id": "no-peeking",
+      "category": "Vitality",
+      "tier": 1,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/No_Peeking",
+      "icon": "recommender/wiki/items/no-peeking.png",
+      "icon_source": "https://deadlock.wiki/File:No_Peeking.png"
+    },
+    {
+      "name": "Snow Boots",
+      "id": "snow-boots",
+      "category": "Vitality",
+      "tier": 1,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Snow_Boots",
+      "icon": "recommender/wiki/items/snow-boots.png",
+      "icon_source": "https://deadlock.wiki/File:Snow_Boots.png"
+    },
+    {
+      "name": "Christmas Morning",
+      "id": "christmas-morning",
+      "category": "Vitality",
+      "tier": 2,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Christmas_Morning",
+      "icon": "recommender/wiki/items/christmas-morning.png",
+      "icon_source": "https://deadlock.wiki/File:Christmas_Morning.png"
+    },
+    {
+      "name": "Dash Away All",
+      "id": "dash-away-all",
+      "category": "Vitality",
+      "tier": 2,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Dash_Away_All",
+      "icon": "recommender/wiki/items/dash-away-all.png",
+      "icon_source": "https://deadlock.wiki/File:Dash_Away_All.png"
+    },
+    {
+      "name": "Gift Exchange",
+      "id": "gift-exchange",
+      "category": "Vitality",
+      "tier": 2,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Gift_Exchange",
+      "icon": "recommender/wiki/items/gift-exchange.png",
+      "icon_source": "https://deadlock.wiki/File:Gift_Exchange.png"
+    },
+    {
+      "name": "Return To Sender",
+      "id": "return-to-sender",
+      "category": "Vitality",
+      "tier": 2,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Return_To_Sender",
+      "icon": "recommender/wiki/items/return-to-sender.png",
+      "icon_source": "https://deadlock.wiki/File:Return_To_Sender.png"
+    },
+    {
+      "name": "Spiked Eggnog",
+      "id": "spiked-eggnog",
+      "category": "Vitality",
+      "tier": 2,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Spiked_Eggnog",
+      "icon": "recommender/wiki/items/spiked-eggnog.png",
+      "icon_source": "https://deadlock.wiki/File:Spiked_Eggnog.png"
+    },
+    {
+      "name": "Christmas Miracle",
+      "id": "christmas-miracle",
+      "category": "Vitality",
+      "tier": 3,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Christmas_Miracle",
+      "icon": "recommender/wiki/items/christmas-miracle.png",
+      "icon_source": "https://deadlock.wiki/File:Christmas_Miracle.png"
+    },
+    {
+      "name": "Home for Christmas",
+      "id": "home-for-christmas",
+      "category": "Vitality",
+      "tier": 3,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Home_for_Christmas",
+      "icon": "recommender/wiki/items/home-for-christmas.png",
+      "icon_source": "https://deadlock.wiki/File:Home_for_Christmas.png"
+    },
+    {
+      "name": "Jolly Old Elf",
+      "id": "jolly-old-elf",
+      "category": "Vitality",
+      "tier": 3,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Jolly_Old_Elf",
+      "icon": "recommender/wiki/items/jolly-old-elf.png",
+      "icon_source": "https://deadlock.wiki/File:Jolly_Old_Elf.png"
+    },
+    {
+      "name": "Santa's Sleigh",
+      "id": "santa-s-sleigh",
+      "category": "Vitality",
+      "tier": 3,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Santa's_Sleigh",
+      "icon": "recommender/wiki/items/santa-s-sleigh.png",
+      "icon_source": "https://deadlock.wiki/File:Santa's_Sleigh.png"
+    },
+    {
+      "name": "Snow Angel",
+      "id": "snow-angel",
+      "category": "Vitality",
+      "tier": 3,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Snow_Angel",
+      "icon": "recommender/wiki/items/snow-angel.png",
+      "icon_source": "https://deadlock.wiki/File:Snow_Angel.png"
+    },
+    {
+      "name": "Static Sweater",
+      "id": "static-sweater",
+      "category": "Vitality",
+      "tier": 3,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Static_Sweater",
+      "icon": "recommender/wiki/items/static-sweater.png",
+      "icon_source": "https://deadlock.wiki/File:Static_Sweater.png"
+    },
+    {
+      "name": "Warm Mittens",
+      "id": "warm-mittens",
+      "category": "Vitality",
+      "tier": 3,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Warm_Mittens",
+      "icon": "recommender/wiki/items/warm-mittens.png",
+      "icon_source": "https://deadlock.wiki/File:Warm_Mittens.png"
+    },
+    {
+      "name": "Christmas Truce",
+      "id": "christmas-truce",
+      "category": "Vitality",
+      "tier": 4,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Christmas_Truce",
+      "icon": "recommender/wiki/items/christmas-truce.png",
+      "icon_source": "https://deadlock.wiki/File:Christmas_Truce.png"
+    },
+    {
+      "name": "Eight Maids a-Milking",
+      "id": "eight-maids-a-milking",
+      "category": "Vitality",
+      "tier": 4,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Eight_Maids_a-Milking",
+      "icon": "recommender/wiki/items/eight-maids-a-milking.png",
+      "icon_source": "https://deadlock.wiki/File:Eight_Maids_a-Milking.png"
+    },
+    {
+      "name": "Ghost of Christmas Past",
+      "id": "ghost-of-christmas-past",
+      "category": "Vitality",
+      "tier": 4,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Ghost_of_Christmas_Past",
+      "icon": "recommender/wiki/items/ghost-of-christmas-past.png",
+      "icon_source": "https://deadlock.wiki/File:Ghost_of_Christmas_Past.png"
+    },
+    {
+      "name": "Long Winter's Nap",
+      "id": "long-winter-s-nap",
+      "category": "Vitality",
+      "tier": 4,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Long_Winter's_Nap",
+      "icon": "recommender/wiki/items/long-winter-s-nap.png",
+      "icon_source": "https://deadlock.wiki/File:Long_Winter's_Nap.png"
+    },
+    {
+      "name": "Mistletoe",
+      "id": "mistletoe",
+      "category": "Vitality",
+      "tier": 4,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Mistletoe",
+      "icon": "recommender/wiki/items/mistletoe.png",
+      "icon_source": "https://deadlock.wiki/File:Mistletoe.png"
+    },
+    {
+      "name": "Santa's Suit",
+      "id": "santa-s-suit",
+      "category": "Vitality",
+      "tier": 4,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Santa's_Suit",
+      "icon": "recommender/wiki/items/santa-s-suit.png",
+      "icon_source": "https://deadlock.wiki/File:Santa's_Suit.png"
+    },
+    {
+      "name": "Ugly Sweater",
+      "id": "ugly-sweater",
+      "category": "Vitality",
+      "tier": 4,
+      "mode": "Festive",
+      "cost": null,
+      "wiki_url": "https://deadlock.wiki/Ugly_Sweater",
+      "icon": "recommender/wiki/items/ugly-sweater.png",
+      "icon_source": "https://deadlock.wiki/File:Ugly_Sweater.png"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121c20">
+  <title>{% block title %}Deadlock Field Guide{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'recommender/styles.css' %}">
+  <script src="{% static 'recommender/app.js' %}" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="{% url 'home' %}" aria-label="Deadlock Field Guide home">
+        {% include 'recommender/mark.html' %}
+        <span><strong>Deadlock</strong><small>Field Guide</small></span>
+      </a>
+      <div class="side-label">Workspace</div>
+      <nav class="side-nav" aria-label="Main navigation">
+        <a href="{% url 'home' %}" {% if request.resolver_match.url_name == 'home' %}class="active" aria-current="page"{% endif %}>{% include 'recommender/icon.html' with name='home' %}<span>Overview</span></a>
+        <a href="{% url 'item_recommender' %}" {% if request.resolver_match.url_name == 'item_recommender' %}class="active" aria-current="page"{% endif %}>{% include 'recommender/icon.html' with name='planner' %}<span>Item planner</span></a>
+        <a href="{% url 'hero_stats' %}" {% if request.resolver_match.url_name == 'hero_stats' %}class="active" aria-current="page"{% endif %}>{% include 'recommender/icon.html' with name='stats' %}<span>Hero stats</span></a>
+        <a href="{% url 'hero_library' %}" {% if request.resolver_match.url_name == 'hero_library' %}class="active" aria-current="page"{% endif %}>{% include 'recommender/icon.html' with name='users' %}<span>Hero library</span></a>
+        <a href="{% url 'item_library' %}" {% if request.resolver_match.url_name == 'item_library' %}class="active" aria-current="page"{% endif %}>{% include 'recommender/icon.html' with name='planner' %}<span>Item library</span></a>
+      </nav>
+      <div class="sidebar-note"><span class="note-line"></span><span>Independent companion<br>for Deadlock</span></div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <span class="topbar-label">Field Guide <span aria-hidden="true">/</span> {% block breadcrumb %}Overview{% endblock %}</span>
+        <span class="topbar-badge"><i></i> Companion app</span>
+      </header>
+      <main id="content" class="main-content">
+        {% block content %}{% endblock %}
+      </main>
+      <footer class="app-footer">Deadlock Field Guide <span>Reference data and icons from <a href="https://deadlock.wiki/">Deadlock Wiki</a> · Independent fan project</span></footer>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{% extends 'recommender/base.html' %}
+{% load static %}
+{% block title %}Item library · Deadlock Field Guide{% endblock %}
+{% block breadcrumb %}Item library{% endblock %}
+{% block content %}
+<div class="page-intro"><p class="eyebrow">Wiki reference</p><h1>Item library</h1><p>Browse item icons, categories, tiers, and availability from the wiki snapshot.</p></div>
+<form class="library-filter panel" method="get">
+  <div class="search-wrap">{% include 'recommender/icon.html' with name='search' %}<label class="sr-only" for="item-query">Search items</label><input id="item-query" name="q" type="search" placeholder="Search items…" value="{{ query }}"></div>
+  <div><label for="category">Category</label><select id="category" name="category"><option value="">All categories</option>{% for value in categories %}<option {% if value == category %}selected{% endif %}>{{ value }}</option>{% endfor %}</select></div>
+  <div><label for="mode">Mode</label><select id="mode" name="mode"><option value="">All modes</option>{% for value in modes %}<option {% if value == mode %}selected{% endif %}>{{ value }}</option>{% endfor %}</select></div>
+  <button class="button primary" type="submit">Filter</button>
+</form>
+<p class="library-count">{{ page.paginator.count }} of {{ total }} items</p>
+<div class="library-grid">
+{% for item in page %}
+  <article class="library-card">
+    <div class="library-identity"><img src="{% static item.icon %}" alt="" width="64" height="64" loading="lazy"><div><p class="eyebrow">{{ item.category }} · Tier {{ item.tier }}</p><h2>{{ item.name }}</h2></div></div>
+    <div class="tag-list"><span>{{ item.mode }}</span>{% if item.cost %}<span>{{ item.cost }} souls</span>{% endif %}</div>
+    <div class="source-links"><a class="source-link" href="{{ item.wiki_url }}">Wiki details {% include 'recommender/icon.html' with name='arrow' %}</a><a href="{{ item.icon_source }}">Icon source</a></div>
+  </article>
+{% empty %}<p class="panel">No items match your filters.</p>{% endfor %}
+</div>
+{% if page.paginator.num_pages > 1 %}
+<nav class="pagination" aria-label="Item pages">
+  {% if page.has_previous %}<a class="button secondary" href="?q={{ query|urlencode }}&amp;category={{ category|urlencode }}&amp;mode={{ mode|urlencode }}&amp;page={{ page.previous_page_number }}">Previous</a>{% endif %}
+  <span>Page {{ page.number }} of {{ page.paginator.num_pages }}</span>
+  {% if page.has_next %}<a class="button secondary" href="?q={{ query|urlencode }}&amp;category={{ category|urlencode }}&amp;mode={{ mode|urlencode }}&amp;page={{ page.next_page_number }}">Next</a>{% endif %}
+</nav>
+{% endif %}
+{% endblock %}

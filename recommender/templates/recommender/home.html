@@ -1,63 +1,34 @@
-<!-- recommender/templates/recommender/home.html -->
-
+{% extends 'recommender/base.html' %}
 {% load static %}
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Learn Deadlock</title>
-    <link rel="stylesheet" href="{% static 'recommender/styles.css' %}">
-</head>
-<body>
-    <header>
-        <div class="page-wrapper">
-            <div class="container">
-                <h1>Learn Deadlock</h1>
-            <nav class="nav-bar">
-                <a href="{% url 'item_recommender' %}" class="nav-link">Item Recommender</a>
-                <a href="{% url 'hero_stats' %}" class="nav-link">Hero Stats</a>
-                <div class="toggle-switch">
-                    <label for="theme-toggle">Dark Mode</label>
-                    <label class="switch">
-                        <input type="checkbox" id="theme-toggle">
-                        <span class="slider"></span>
-                    </label>
-                </div>
-            </nav>
-            </div>
-
-            <footer class="footer">
-                <p>&copy; 2024 Edin Beteivaz. All rights reserved.</p>
-                <p>Contact: edinbeteivaz@gmail.com | GitHub: <a href="https://github.com/edin2pies" target="_blank">edin2pies</a></p>
-            </footer>
-
-        </div>
-    </header>
-
-    <script>
-        // Dark Mode Toggle Script
-        const toggleSwitch = document.getElementById('theme-toggle');
-        const currentTheme = localStorage.getItem('theme') ? localStorage.getItem('theme') : null;
-
-        if (currentTheme) {
-            document.documentElement.setAttribute('data-theme', currentTheme);
-
-            if (currentTheme === 'dark') {
-                toggleSwitch.checked = true;
-            }
-        }
-
-        toggleSwitch.addEventListener('change', function(event) {
-            if (event.target.checked) {
-                document.documentElement.setAttribute('data-theme', 'dark');
-                localStorage.setItem('theme', 'dark');
-            } else {
-                document.documentElement.setAttribute('data-theme', 'light');
-                localStorage.setItem('theme', 'light');
-            }
-        });
-    </script>
-
-</body>
-</html>
+{% block title %}Overview · Deadlock Field Guide{% endblock %}
+{% block content %}
+<section class="hero-banner">
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="eyebrow-line"></span> Companion workspace</p>
+    <h1>Deadlock<br><em>Field Guide</em></h1>
+    <p class="hero-description">A focused workspace for planning item selections and exploring the hero reference.</p>
+    <a class="button primary" href="{% url 'item_recommender' %}">Open item planner {% include 'recommender/icon.html' with name='arrow' %}</a>
+  </div>
+  <div class="hero-art" aria-hidden="true"><img src="{% static 'recommender/skyline.svg' %}" alt=""></div>
+</section>
+<section class="tools-section" aria-labelledby="tools-heading">
+  <div class="section-heading"><div><p class="eyebrow">Workspace tools</p><h2 id="tools-heading">Explore the guide</h2></div><span class="section-rule"></span></div>
+  <div class="tool-grid">
+    <a class="tool-card" href="{% url 'item_recommender' %}">
+      <span class="tool-icon">{% include 'recommender/icon.html' with name='planner' %}</span>
+      <span class="tool-index">01 / Planner</span>
+      <h3>Item planner</h3>
+      <p>Select your hero and the opposing lineup to review the existing recommendation list.</p>
+      <span class="card-action">Open planner {% include 'recommender/icon.html' with name='arrow' %}</span>
+    </a>
+    <a class="tool-card" href="{% url 'hero_stats' %}">
+      <span class="tool-icon teal">{% include 'recommender/icon.html' with name='stats' %}</span>
+      <span class="tool-index">02 / Reference</span>
+      <h3>Hero stats</h3>
+      <p>Browse the available hero reference data and compare values at a selected level.</p>
+      <span class="card-action">View reference {% include 'recommender/icon.html' with name='arrow' %}</span>
+    </a>
+  </div>
+</section>
+<div class="reference-strip"><span>{% include 'recommender/icon.html' with name='users' %} {{ hero_count }} heroes in the current reference</span><span>Community-built companion</span></div>
+{% endblock %}

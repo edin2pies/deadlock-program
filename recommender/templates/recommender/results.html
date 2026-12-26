@@ -1,92 +1,21 @@
-<!-- recommender/templates/recommender/results.html -->
-
-{% load static %}
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Recommended Items • Results</title>
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Styles CSS -->
-    <link rel="stylesheet" href="{% static 'recommender/styles.css' %}">
-</head>
-<body>
-    <!-- Dark Mode Toggle -->
-    <div class="toggle-switch">
-        <label for="theme-toggle">Dark Mode</label>
-        <label class="switch">
-            <input type="checkbox" id="theme-toggle">
-            <span class="slider"></span>
-        </label>
-    </div>
-    <div class="page-wrapper">
-        <div class="container">
-            <h1>Recommended Items for {{ player_hero }}</h1>
-
-            <div class="results">
-                {% if preferred_sorted %}
-                    <h2>Preferred Items:</h2>
-                    <ul>
-                        {% for item, details in preferred_sorted %}
-                            <li>
-                                <strong>{{ item }}</strong><br>
-                                - Counters {{ details.count }} hero(es)<br>
-                                - Affected heroes: {{ details.heroes|join:", " }}
-                            </li>
-                        {% endfor %}
-                    </ul>
-                {% endif %}
-
-                {% if remaining_sorted %}
-                    <h2>Other Recommended Items:</h2>
-                    <ul>
-                        {% for item, details in remaining_sorted %}
-                            <li>
-                                <strong>{{ item }}</strong><br>
-                                - Counters {{ details.count }} hero(es)<br>
-                                - Affected heroes: {{ details.heroes|join:", " }}
-                            </li>
-                        {% endfor %}
-                    </ul>
-                {% endif %}
-            </div>
-
-            <a href="{% url 'home' %}" class="btn-clear">Back to Home</a>
-        </div>
-
-        <footer class="footer">
-            <p>&copy; 2024 Edin Beteivaz. All rights reserved.</p>
-            <p>Contact: edinbeteivaz@gmail.com | GitHub: <a href="https://github.com/edin2pies" target="_blank">edin2pies</a></p>
-        </footer>
-    </div>
-
-    <!-- Bootstrap JS Bundle with Popper -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-
-    <script>
-        // Dark Mode Toggle Script
-        const toggleSwitch = document.getElementById('theme-toggle');
-        const currentTheme = localStorage.getItem('theme') ? localStorage.getItem('theme') : null;
-
-        if (currentTheme) {
-            document.documentElement.setAttribute('data-theme', currentTheme);
-
-            if (currentTheme === 'dark') {
-                toggleSwitch.checked = true;
-            }
-        }
-
-        toggleSwitch.addEventListener('change', function(event) {
-            if (event.target.checked) {
-                document.documentElement.setAttribute('data-theme', 'dark');
-                localStorage.setItem('theme', 'dark');
-            } else {
-                document.documentElement.setAttribute('data-theme', 'light');
-                localStorage.setItem('theme', 'light');
-            }
-        });
-    </script>
-</body>
-</html>
+{% extends 'recommender/base.html' %}
+{% block title %}Planner results · Deadlock Field Guide{% endblock %}
+{% block breadcrumb %}Planner results{% endblock %}
+{% block content %}
+<div class="page-intro"><p class="eyebrow">Planner output</p><h1>Recommendations</h1><p>Results for {{ player_hero }} based on the selected opposing lineup.</p></div>
+<section class="panel lineup-summary"><span class="eyebrow">Your hero</span><strong>{{ player_hero }}</strong><span class="eyebrow">Opposing lineup</span><div class="tag-list">{% for hero in opponents %}<span>{{ hero }}</span>{% endfor %}</div></section>
+{% if preferred_sorted %}
+<section class="result-section"><div class="section-heading"><div><p class="eyebrow">Priority</p><h2>Preferred items</h2></div><span class="section-rule"></span></div>
+<div class="result-grid">{% for item, details in preferred_sorted %}
+  <article class="result-card"><span class="result-count">{{ details.count }} match{{ details.count|pluralize }}</span><h3>{{ item }}</h3><p>Related heroes</p><div class="tag-list">{% for hero in details.heroes %}<span>{{ hero }}</span>{% endfor %}</div></article>
+{% endfor %}</div></section>
+{% endif %}
+{% if remaining_sorted %}
+<section class="result-section"><div class="section-heading"><div><p class="eyebrow">Additional options</p><h2>Other items</h2></div><span class="section-rule"></span></div>
+<div class="result-grid">{% for item, details in remaining_sorted %}
+  <article class="result-card"><span class="result-count">{{ details.count }} match{{ details.count|pluralize }}</span><h3>{{ item }}</h3><p>Related heroes</p><div class="tag-list">{% for hero in details.heroes %}<span>{{ hero }}</span>{% endfor %}</div></article>
+{% endfor %}</div></section>
+{% endif %}
+{% if not preferred_sorted and not remaining_sorted %}<div class="panel"><p>No matching entries are available in the current reference.</p></div>{% endif %}
+<div class="form-actions"><a class="button primary" href="{% url 'item_recommender' %}">Back to planner {% include 'recommender/icon.html' with name='arrow' %}</a></div>
+{% endblock %}

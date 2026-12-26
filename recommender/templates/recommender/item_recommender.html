@@ -1,136 +1,38 @@
-<!-- recommender/templates/recommender/home.html -->
-
+{% extends 'recommender/base.html' %}
 {% load static %}
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Item Recommender • Deadlock</title>
-    <link rel="stylesheet" href="{% static 'recommender/styles.css' %}">
-</head>
-<body>
-    <!-- Dark Mode Toggle -->
-    <div class="toggle-switch">
-        <label for="theme-toggle">Dark Mode</label>
-        <label class="switch">
-            <input type="checkbox" id="theme-toggle">
-            <span class="slider"></span>
-        </label>
+{% block title %}Item planner · Deadlock Field Guide{% endblock %}
+{% block breadcrumb %}Item planner{% endblock %}
+{% block content %}
+<div class="page-intro"><p class="eyebrow">Planning workspace</p><h1>Item planner</h1><p>Choose your hero and the opposing lineup to view the saved recommendations.</p></div>
+<form method="post" class="planner-form" data-planner>
+  {% csrf_token %}
+  {% if form.errors %}<div class="error-message" role="alert">Please choose a valid hero and at least one opposing hero.</div>{% endif %}
+  <section class="panel">
+    <div class="panel-heading"><span class="step-number">01</span><div><p class="eyebrow">Your lineup</p><h2>Choose your hero</h2></div></div>
+    <label for="id_player_hero">Your hero</label>
+    <select name="player_hero" id="id_player_hero" required>
+      <option value="">Choose your hero</option>
+      {% for hero in heroes %}<option value="{{ hero.name }}" {% if selected_player == hero.name %}selected{% endif %}>{{ hero.name }}</option>{% endfor %}
+    </select>
+  </section>
+  <fieldset class="panel opponent-panel">
+    <legend class="sr-only">Opposing heroes</legend>
+    <div class="panel-heading"><span class="step-number">02</span><div><p class="eyebrow">Opposing lineup</p><h2>Select heroes</h2></div></div>
+    <div class="grid-toolbar">
+      <div class="search-wrap">{% include 'recommender/icon.html' with name='search' %}<label class="sr-only" for="hero-search">Filter heroes</label><input type="search" id="hero-search" placeholder="Filter heroes…" data-hero-search></div>
+      <div class="selection-status"><span data-selection-count aria-live="polite">0 selected</span><button type="button" class="quiet-button" data-clear>Clear</button></div>
     </div>
-    <div class="page-wrapper">
-        <div class="container">
-            <a href="{% url 'home' %}"><h1>Game Item Recommender</h1></a>
-
-            {% if error %}
-                <p class="error">{{ error }}</p>
-            {% endif %}
-
-            <form method="POST" onsubmit="return validateForm()">
-                {% csrf_token %}
-                <div class="form-group">
-                    <label for="player_hero">Select Your Hero:</label>
-                    <select name="player_hero" id="player_hero" class="form-control">
-                        <option value="">--Select a Hero--</option>
-                        {% for hero in heroes %}
-                            <option value="{{ hero }}">{{ hero }}</option>
-                        {% endfor %}
-                    </select>
-                </div>
-
-                <div class="form-group">
-                    <label>Select Enemy Heroes:</label>
-                    <div class="checkbox-list">
-                        {% for hero in heroes %}
-                            <div class="checkbox-item">
-                                <input type="checkbox" id="enemy_{{ forloop.counter }}" name="enemy_heroes" value="{{ hero }}">
-                                <img src="{% static 'recommender/icons/'|add:hero|add:'.png' %}" alt="{{ hero }}" class="hero-icon">
-                                <label for="enemy_{{ forloop.counter }}">{{ hero }}</label>
-                            </div>
-                        {% endfor %}
-                    </div>
-                </div>
-
-                <!-- Button Group -->
-                <div class="button-group">
-                    <button type="submit" class="btn-submit">Get Recommended Items</button>
-                    <button type="button" class="btn-clear" onclick="clearSelections()">Clear Selections</button>
-                </div>
-            </form>
+    <div class="hero-grid">
+      {% for hero in heroes %}
+      <label class="hero-option" data-hero-name="{{ hero.name|lower }}">
+        <input type="checkbox" name="enemy_heroes" value="{{ hero.name }}" {% if hero.name in selected_heroes %}checked{% endif %}>
+        <img src="{% static hero.icon %}" alt="" width="48" height="48">
+        <span>{{ hero.name }}</span><span class="option-check">{% include 'recommender/icon.html' with name='check' %}</span>
+      </label>
+      {% endfor %}
     </div>
-
-    <footer class="footer">
-        <p>&copy; 2024 Edin Beteivaz. All rights reserved.</p>
-        <p>Contact: edinbeteivaz@gmail.com | GitHub: <a href="https://github.com/edin2pies" target="_blank">edin2pies</a></p>
-    </footer>
-    </div>
-
-    <script>
-        function validateForm() {
-            const playerHero = document.getElementById('player_hero').value;
-            const enemyHeroes = document.querySelectorAll('input[name="enemy_heroes"]:checked');
-
-            if (!playerHero) {
-                alert('Please select your hero.');
-                return false;
-            }
-
-            if (enemyHeroes.length === 0) {
-                alert('Please select at least one enemy hero.');
-                return false;
-            }
-
-            return true;
-        }
-
-        // Dark Mode Toggle Script
-        const toggleSwitch = document.getElementById('theme-toggle');
-        const currentTheme = localStorage.getItem('theme') ? localStorage.getItem('theme') : null;
-
-        if (currentTheme) {
-            document.documentElement.setAttribute('data-theme', currentTheme);
-
-            if (currentTheme === 'dark') {
-                toggleSwitch.checked = true;
-            }
-        }
-
-        toggleSwitch.addEventListener('change', function(event) {
-            if (event.target.checked) {
-                document.documentElement.setAttribute('data-theme', 'dark');
-                localStorage.setItem('theme', 'dark');
-            } else {
-                document.documentElement.setAttribute('data-theme', 'light');
-                localStorage.setItem('theme', 'light');
-            }
-        });
-
-        // Clear Selections Script
-        function clearSelections() {
-            // Reset the player hero selection
-            document.getElementById('player_hero').selectedIndex = 0;
-
-            // Uncheck all enemy hero checkboxes
-            const checkboxes = document.querySelectorAll('input[name="enemy_heroes"]');
-            checkboxes.forEach(checkbox => {
-                checkbox.checked = false;
-            });
-
-            // Uncheck the "Select All" checkbox if it's checked
-            const selectAll = document.getElementById('select_all');
-            if (selectAll.checked) {
-                selectAll.checked = false;
-            }
-        }
-
-        // Toggle Select All Checkboxes
-        function toggleSelectAll(source) {
-            const checkboxes = document.querySelectorAll('input[name="enemy_heroes"]');
-            checkboxes.forEach(checkbox => {
-                checkbox.checked = source.checked;
-            });
-        }
-    </script>
-</body>
-</html>
-
+    <p class="filter-empty" data-filter-empty hidden>No heroes match your search.</p>
+  </fieldset>
+  <div class="form-actions"><button class="button primary" type="submit">View recommendations {% include 'recommender/icon.html' with name='arrow' %}</button><a class="button secondary" href="{% url 'item_recommender' %}">Reset form</a></div>
+</form>
+{% endblock %}

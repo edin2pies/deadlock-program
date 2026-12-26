@@ -1,101 +1,76 @@
-# recommender/views.py
-
+from django.core.paginator import Paginator
 from django.shortcuts import render
-from .data import hero_counters, preferred_items, original_hero_names, get_counter_items_ordered, prioritize_items, hero_stats_growth
-from .forms import HeroForm
-import re
+
+from . import catalog
+from .data import clean_hero_input, get_counter_items_ordered, prioritize_items, preferred_items
+from .forms import HeroForm, HeroStatsForm
+
 
 def home(request):
-    return render(request, 'recommender/home.html')
-
-def hero_stats(request):
-    hero_stats_data = hero_stats_growth  # Ensure this is correctly imported from data.py
-    selected_hero = request.GET.get('hero', 'abrams')  # Default to 'abrams' if no hero selected
-    selected_level = int(request.GET.get('level', 1))  # Default to level 1 if no level selected
-
-    # Calculate stats based on selected hero and level
-    if selected_hero in hero_stats_data:
-        base_health = hero_stats_data[selected_hero]['base_health']
-        health_growth = hero_stats_data[selected_hero]['health_growth']
-        base_damage = hero_stats_data[selected_hero]['base_damage']
-        damage_growth = hero_stats_data[selected_hero]['damage_growth']
-        base_light = hero_stats_data[selected_hero]['base_light']
-        light_growth = hero_stats_data[selected_hero]['light_growth']
-        base_heavy = hero_stats_data[selected_hero]['base_heavy']
-        heavy_growth = hero_stats_data[selected_hero]['heavy_growth']
-
-        # Calculate current stats
-        current_health = round(base_health + (health_growth * (selected_level)))
-        current_damage = round(base_damage + (damage_growth * (selected_level)))
-        current_light = round(base_light + (light_growth * (selected_level)))
-        current_heavy = round(base_heavy + (heavy_growth * (selected_level)))
-
-        # Create a dictionary for template rendering
-        hero_stats = {
-            'name': selected_hero,
-            'base_health': base_health,
-            'current_health': current_health,
-            'base_damage': base_damage,
-            'current_damage': current_damage,
-            'base_light': base_light,
-            'current_light': current_light,
-            'base_heavy': base_heavy,
-            'current_heavy': current_heavy,
-            'level': selected_level
-        }
-    else:
-        hero_stats = {}
-
-    # Create a list of levels from 1 to 10
-    levels = list(range(1, 15))  # This creates a list of levels [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
-
-    return render(request, 'recommender/hero_stats.html', {
-        'hero_stats': hero_stats,
-        'hero_names': hero_stats_data.keys(),  # Pass available hero names
-        'selected_hero': selected_hero,
-        'selected_level': selected_level,
-        'levels': levels  # Pass the levels list to the template
+    return render(request, "recommender/home.html", {
+        "hero_count": len(catalog.heroes()), "item_count": len(catalog.items()),
     })
 
+
 def item_recommender(request):
-    error_message = None
-    player_hero = None
-    preferred_sorted = []
-    remaining_sorted = []
+    form = HeroForm(request.POST if request.method == "POST" else None)
+    if request.method == "POST" and form.is_valid():
+        player = form.cleaned_data["player_hero"]
+        opponents = form.cleaned_data["enemy_heroes"]
+        known_items = {item["name"] for item in catalog.items() if item["mode"] == "Standard"}
+        counters = {name: details for name, details in get_counter_items_ordered(opponents)
+                    if name in known_items}
+        priority, other = prioritize_items(preferred_items.get(clean_hero_input(player), []), counters)
+        return render(request, "recommender/results.html", {
+            "player_hero": player, "opponents": opponents,
+            "preferred_sorted": priority, "remaining_sorted": other,
+        })
+    return render(request, "recommender/item_recommender.html", {
+        "form": form, "heroes": catalog.heroes(),
+        "selected_heroes": form["enemy_heroes"].value() or [],
+        "selected_player": form["player_hero"].value() or "",
+    })
 
-    if request.method == 'POST':
-        player_hero = request.POST.get('player_hero')
-        enemy_heroes = request.POST.getlist('enemy_heroes')
-        print("Player Hero:", player_hero)
-        print("Enemy Heroes:", enemy_heroes)
 
-        if not player_hero:
-            error_message = "Please select your hero."
-        elif not enemy_heroes:
-            error_message = "Please select at least one enemy hero."
-        else:
-            # Clean and process player hero
-            cleaned_player_hero = re.sub(r'[^a-zA-Z]', '', player_hero).lower()
-            player_preferred = preferred_items.get(cleaned_player_hero, [])
+def hero_stats(request):
+    data = request.GET if request.GET else {"hero": "abrams", "level": 1}
+    form = HeroStatsForm(data)
+    stats = None
+    if form.is_valid():
+        hero = next(h for h in catalog.heroes() if h["id"] == form.cleaned_data["hero"])
+        level = form.cleaned_data["level"]
+        base = hero["stats"]
+        health = base["health"] + base.get("health_growth", 0) * (level - 1)
+        stats = {"name": hero["name"], "level": level, "icon": hero["icon"], "metrics": [
+            {"label": "Health", "current": health, "base": base["health"]},
+            {"label": "Health regen", "current": base["health_regen"], "base": base["health_regen"]},
+            {"label": "Move speed", "current": base["move_speed"], "base": base["move_speed"]},
+            {"label": "Stamina", "current": base["stamina"], "base": base["stamina"]},
+        ]}
+    return render(request, "recommender/hero_stats.html", {"form": form, "stats": stats})
 
-            # Get counter items
-            counter_items_sorted = get_counter_items_ordered(enemy_heroes)
-            counter_items_dict = {item: details for item, details in counter_items_sorted}
 
-            # Prioritize items
-            preferred_sorted, remaining_sorted = prioritize_items(player_preferred, counter_items_dict)
+def hero_library(request):
+    query = request.GET.get("q", "").strip()[:100]
+    heroes = [h for h in catalog.heroes() if query.casefold() in
+              " ".join([h["name"], *h["tags"]]).casefold()]
+    return render(request, "recommender/hero_library.html", {
+        "heroes": heroes, "query": query, "total": len(catalog.heroes()),
+    })
 
-            # Render results.html with the recommended items
-            return render(request, 'recommender/results.html', {
-                'player_hero': player_hero,
-                'preferred_sorted': preferred_sorted,
-                'remaining_sorted': remaining_sorted
-            })
 
-    return render(request, 'recommender/item_recommender.html', {
-        'heroes': sorted(original_hero_names.values()),
-        'error': error_message,
-        'player_hero': player_hero,
-        'preferred_sorted': preferred_sorted,
-        'remaining_sorted': remaining_sorted,
+def item_library(request):
+    query = request.GET.get("q", "").strip()[:100]
+    category = request.GET.get("category", "")
+    mode = request.GET.get("mode", "")
+    categories = ("Weapon", "Spirit", "Vitality")
+    modes = ("Standard", "Street Brawl", "Festive")
+    items = [i for i in catalog.items()
+             if query.casefold() in i["name"].casefold()
+             and (category not in categories or i["category"] == category)
+             and (mode not in modes or i["mode"] == mode)]
+    page = Paginator(items, 24).get_page(request.GET.get("page"))
+    return render(request, "recommender/item_library.html", {
+        "page": page, "query": query, "category": category, "mode": mode,
+        "categories": categories, "modes": modes, "total": len(catalog.items()),
     })
