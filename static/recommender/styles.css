@@ -60,7 +60,7 @@ h1, h2, h3 { line-height: 1.15; }
 .hero-copy h1 { margin: 13px 0; font: 400 clamp(43px, 5.5vw, 78px)/.96 var(--serif); letter-spacing: -.055em; }
 .hero-copy h1 em { color: var(--copper); font-weight: 400; }
 .hero-description { max-width: 43ch; color: #c0cbc4; margin: 17px 0 22px; }
-.hero-art img { width: 100%; height: auto; }
+.hero-art img { display: block; width: 100%; height: auto; border-radius: 8px; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 44px; padding: 10px 17px; border: 1px solid transparent; border-radius: 8px; font-weight: 700; font-size: 14px; line-height: 1.3; transition: background .18s, border-color .18s, transform .18s; }
 .button:hover { transform: translateY(-1px); }
 .primary { background: var(--copper); color: #211b17; }
@@ -160,7 +160,7 @@ select { width: min(100%, 420px); }
   .topbar { min-height: 38px; padding: 7px 16px; }
   .main-content { padding: 20px 16px 34px; }
   .hero-banner { grid-template-columns: 1fr; padding: 22px; }
-  .hero-art { max-width: 340px; margin: 0 auto; }
+  .hero-art { width: 100%; max-width: 440px; margin: 20px auto 0; }
   .tool-grid, .result-grid { grid-template-columns: 1fr; }
   .reference-strip { flex-wrap: wrap; }
   .app-footer { padding: 14px 16px; }
