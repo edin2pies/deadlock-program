@@ -13,6 +13,10 @@ from bs4 import BeautifulSoup
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "static/recommender/wiki"
 CATALOG = ROOT / "recommender/wiki_catalog.json"
+HERO_ICON_OVERRIDES = {
+    "celeste": "celeste-portrait.png",
+    "venator": "venator-portrait.png",
+}
 API = "https://deadlock.wiki/api.php"
 HEADERS = {"User-Agent": "DeadlockFieldGuide/1.0 (personal reference project)"}
 
@@ -155,9 +159,21 @@ def main():
     urls = image_urls(list(dict.fromkeys(files.values())))
     def download(entry):
         (kind, identifier), filename = entry
-        relative = f"{kind}/{identifier}.png"
+        filename_on_disk = (
+            HERO_ICON_OVERRIDES.get(identifier, identifier + ".png")
+            if kind == "heroes" else identifier + ".png"
+        )
+        relative = f"{kind}/{filename_on_disk}"
         target = ASSETS / relative
         target.parent.mkdir(parents=True, exist_ok=True)
+        if kind == "heroes" and identifier in HERO_ICON_OVERRIDES:
+            if not target.is_file():
+                raise FileNotFoundError(f"Missing supplied portrait: {target}")
+            return (kind, identifier), {
+                "icon": "recommender/wiki/" + relative,
+                "icon_source": "",
+                "icon_credit": "User-provided portrait",
+            }
         content = fetch(urls[filename])
         if not content.startswith(b"\x89PNG\r\n\x1a\n"):
             raise ValueError("Expected PNG: " + filename)

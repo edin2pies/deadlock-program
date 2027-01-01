@@ -18,7 +18,7 @@
     <details class="library-details"><summary>Reference details</summary>
       <p>Base health {{ hero.stats.health }} · Move speed {{ hero.stats.move_speed }} m/s</p>
       <p>Abilities</p><ul>{% for ability in hero.abilities %}<li>{{ ability }}</li>{% endfor %}</ul>
-      <div class="source-links"><a href="{% url 'hero_stats' %}?hero={{ hero.id }}&amp;level=1">View stats</a><a href="{{ hero.icon_source }}">Icon source</a></div>
+      <div class="source-links"><a href="{% url 'hero_stats' %}?hero={{ hero.id }}&amp;level=1">View stats</a>{% if hero.icon_source %}<a href="{{ hero.icon_source }}">Icon source</a>{% elif hero.icon_credit %}<span>{{ hero.icon_credit }}</span>{% endif %}</div>
     </details>
     <a class="source-link" href="{{ hero.wiki_url }}">View on Deadlock Wiki {% include 'recommender/icon.html' with name='arrow' %}</a>
   </article>

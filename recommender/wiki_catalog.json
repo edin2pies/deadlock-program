@@ -181,8 +181,9 @@
         "sprint_speed": 1.6,
         "stamina": 4
       },
-      "icon": "recommender/wiki/heroes/celeste.png",
-      "icon_source": "https://deadlock.wiki/File:Celeste.png"
+      "icon": "recommender/wiki/heroes/celeste-portrait.png",
+      "icon_source": "",
+      "icon_credit": "User-provided portrait"
     },
     {
       "name": "Deadman Danny",
@@ -935,8 +936,9 @@
         "sprint_speed": 1,
         "stamina": 3
       },
-      "icon": "recommender/wiki/heroes/venator.png",
-      "icon_source": "https://deadlock.wiki/File:Venator.png"
+      "icon": "recommender/wiki/heroes/venator-portrait.png",
+      "icon_source": "",
+      "icon_credit": "User-provided portrait"
     },
     {
       "name": "Victor",
